@@ -2,8 +2,8 @@ name: Daily Hot Topics
 
 on:
   schedule:
-    # 每天 UTC 0:00 = 新加坡时间 8:00 AM
-    - cron: "0 0 * * *"
+    # 北京时间 8:00 (UTC 0:00) 和 18:00 (UTC 10:00)
+    - cron: "0 0,10 * * *"
   workflow_dispatch:      # 允许手动触发
 
 jobs:
