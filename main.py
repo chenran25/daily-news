@@ -21,8 +21,8 @@ CATEGORIES = ["AI", "科技", "金融"]
 # 每个分类对应的 RSS 源（可按需增删）
 RSS_FEEDS: dict[str, list[str]] = {
     "AI": [
-        "https://www.technologyreview.com/topic/artificial-intelligence/feed/",
-        "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+        "https://venturebeat.com/feed/",
+        "https://techcrunch.com/feed/",
     ],
     "科技": [
         "https://feeds.bbci.co.uk/news/technology/rss.xml",
