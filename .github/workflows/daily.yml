@@ -2,10 +2,8 @@ name: Daily Hot Topics
 
 on:
   schedule:
-    # 北京时间 8:00 (UTC 0:00)
-    - cron: '0 0 * * *'
-    # 北京时间 18:00 (UTC 10:00)
-    - cron: '0 10 * * *'
+    # 北京时间 11:00 (UTC 3:00)
+    - cron: '0 3 * * *'
   workflow_dispatch:      # 允许手动触发
 
 jobs:
