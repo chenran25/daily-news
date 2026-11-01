@@ -6,6 +6,9 @@ on:
     - cron: '0 3 * * *'
   workflow_dispatch:      # 允许手动触发
 
+permissions:
+  contents: write          # 推送后把 history.json 提交回仓库，第二天用来去重
+
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -28,3 +31,10 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           SERVER_CHAN_KEY: ${{ secrets.SERVER_CHAN_KEY }}
         run: python main.py
+
+      - name: Save push history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add history.json
+          git diff --cached --quiet || (git commit -m "chore: 更新推送历史" && git push)

@@ -1,12 +1,17 @@
 # 每日热点速递
 
-每天自动搜索 AI、科技、金融三大领域过去 24 小时最热门话题，生成摘要并通过 Server酱推送到微信。
+每天自动抓取 AI、科技、金融三大领域过去 26 小时的真实新闻，生成摘要并通过 Server酱推送到微信。
 
 ## 工作原理
 
 ```
-DeepSeek 联网搜索 → 生成摘要 → Server酱 → 微信
+多家媒体 RSS → 去重（7 天历史 + 跨栏目）→ 按来源轮流取材 → DeepSeek 挑选总结 → Server酱 → 微信
 ```
+
+- **来源**：AI（TechCrunch AI、The Verge AI、MIT 科技评论、量子位）；科技（The Verge、Ars Technica、BBC、IT之家）；金融（CNBC、MarketWatch、华尔街见闻、FT中文网、BBC 商业）。在 `main.py` 的 `RSS_FEEDS` 里增删。
+- **不重复**：推过的新闻记在 `history.json`（保留 7 天，Actions 运行后自动提交）；同一事件只在一个栏目出现；导购促销稿会被过滤。
+- **不偏科**：每个来源最多给模型 12 条，同一来源最多选 2 条，推送末尾附"今日来源分布"。
+- 本地预览：`python main.py --no-llm` 只看候选（不需要 Key），`python main.py --dry-run` 生成摘要但不推送。
 
 ## 快速开始
 
