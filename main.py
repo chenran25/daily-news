@@ -26,6 +26,7 @@ DEEPSEEK_API_KEY = os.environ.get("DEEPSEEK_API_KEY", "")
 SERVER_CHAN_KEY = os.environ.get("SERVER_CHAN_KEY", "")
 
 DEEPSEEK_BASE = "https://api.deepseek.com"
+DEEPSEEK_MODEL = "deepseek-flash"
 SERVER_CHAN_URL = "https://sctapi.ftqq.com/{key}.send"
 
 HISTORY_PATH = Path(__file__).with_name("history.json")
@@ -243,28 +244,44 @@ def summarize_news(category: str, items: list[dict], chosen_elsewhere: list[str]
         f"真实新闻列表：\n\n{news_text}"
     )
 
-    resp = requests.post(
-        f"{DEEPSEEK_BASE}/chat/completions",
-        headers={
-            "Authorization": f"Bearer {DEEPSEEK_API_KEY}",
-            "Content-Type": "application/json",
-        },
-        json={
-            "model": "deepseek-chat",
-            "messages": [
-                {
-                    "role": "system",
-                    "content": "你是一个严谨的新闻编辑。你只基于用户提供的真实新闻源进行总结，绝不编造任何内容。输出使用中文。",
-                },
-                {"role": "user", "content": prompt},
-            ],
-            "temperature": 0.3,
-            "max_tokens": 4096,
-        },
-        timeout=120,
-    )
-    resp.raise_for_status()
-    return resp.json()["choices"][0]["message"]["content"]
+    # 旧模型名 deepseek-chat 已于 2026-07-24 下线；新模型默认带思考，这里关掉，保持原来的直接输出
+    for attempt in (1, 2):
+        resp = requests.post(
+            f"{DEEPSEEK_BASE}/chat/completions",
+            headers={
+                "Authorization": f"Bearer {DEEPSEEK_API_KEY}",
+                "Content-Type": "application/json",
+            },
+            json={
+                "model": DEEPSEEK_MODEL,
+                "thinking": {"type": "disabled"},
+                "messages": [
+                    {
+                        "role": "system",
+                        "content": "你是一个严谨的新闻编辑。你只基于用户提供的真实新闻源进行总结，绝不编造任何内容。输出使用中文。",
+                    },
+                    {"role": "user", "content": prompt},
+                ],
+                "temperature": 0.3,
+                "max_tokens": 4096,
+            },
+            timeout=120,
+        )
+        resp.raise_for_status()
+        text = (resp.json()["choices"][0]["message"].get("content") or "").strip()
+        # 合格的输出至少有一个"### "标题，并且引用了列表里的真实链接
+        if "### " in text and picked_items(text, items):
+            return text
+        print(f"   ⚠️ 第 {attempt} 次总结结果不合格（{len(text)} 字），{'重试' if attempt == 1 else '改发原始标题'}")
+    return fallback_list(items)
+
+
+def fallback_list(items: list[dict]) -> str:
+    """模型总结失败时，直接列出前几条原始标题，至少不推乱码"""
+    lines = ["> ⚠️ 今天 AI 总结失败，下面是原始新闻标题"]
+    for i, it in enumerate(items[:5], 1):
+        lines.append(f"{i}. 【{it['source']}】[{it['title']}]({it['link']})")
+    return "\n".join(lines)
 
 
 def picked_items(text: str, items: list[dict]) -> list[dict]:
