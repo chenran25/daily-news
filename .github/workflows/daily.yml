@@ -36,5 +36,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add history.json
-          git diff --cached --quiet || (git commit -m "chore: 更新推送历史" && git push)
+          git add history.json vocab.json
+          git diff --cached --quiet || (git commit -m "chore: 更新推送历史和词汇" && git push)

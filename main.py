@@ -3,6 +3,7 @@
 
 防重复：只看最近 26 小时；记住最近 7 天推过的新闻（history.json）；三个栏目之间同一事件只出现一次。
 防来源集中：每个栏目多家媒体轮流取材，同一来源最多 2 条，末尾列出来源分布。
+学英语：最后从当天选中的英文新闻原文里挑几个词，附音标、释义和原句；30 天内学过的词不再出现（vocab.json）。
 用法：
   python main.py             # 正常运行：总结、推送、更新 history.json
   python main.py --dry-run   # 总结但不推送、不写历史，打印结果
@@ -31,6 +32,9 @@ SERVER_CHAN_URL = "https://sctapi.ftqq.com/{key}.send"
 
 HISTORY_PATH = Path(__file__).with_name("history.json")
 HISTORY_DAYS = 7
+VOCAB_PATH = Path(__file__).with_name("vocab.json")
+VOCAB_DAYS = 30            # 这么多天内学过的词不再重复
+VOCAB_COUNT = "6-8"
 WINDOW_HOURS = 26          # 每天跑一次，留 2 小时余量
 PER_SOURCE_INPUT = 12      # 每个来源最多给模型看多少条
 MAX_INPUT = 40             # 每个栏目最多给模型看多少条
@@ -142,6 +146,19 @@ def save_history(history: list[dict]) -> None:
     HISTORY_PATH.write_text(json.dumps(history, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def load_vocab() -> list[dict]:
+    try:
+        items = json.loads(VOCAB_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=VOCAB_DAYS)).date().isoformat()
+    return [v for v in items if v.get("date", "") >= cutoff]
+
+
+def save_vocab(vocab: list[dict]) -> None:
+    VOCAB_PATH.write_text(json.dumps(vocab, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 # ---------------------------------------------------------------------------
 # RSS 抓取
 # ---------------------------------------------------------------------------
@@ -216,6 +233,27 @@ def fetch_all_news(category: str, history: list[dict]) -> list[dict]:
 # ---------------------------------------------------------------------------
 # DeepSeek 总结
 # ---------------------------------------------------------------------------
+def deepseek_chat(system: str, prompt: str, json_mode: bool = False) -> str:
+    # 旧模型名 deepseek-chat 已于 2026-07-24 下线；新模型默认带思考，这里关掉，保持原来的直接输出
+    payload = {
+        "model": DEEPSEEK_MODEL,
+        "thinking": {"type": "disabled"},
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}],
+        "temperature": 0.3,
+        "max_tokens": 4096,
+    }
+    if json_mode:
+        payload["response_format"] = {"type": "json_object"}
+    resp = requests.post(
+        f"{DEEPSEEK_BASE}/chat/completions",
+        headers={"Authorization": f"Bearer {DEEPSEEK_API_KEY}", "Content-Type": "application/json"},
+        json=payload,
+        timeout=120,
+    )
+    resp.raise_for_status()
+    return (resp.json()["choices"][0]["message"].get("content") or "").strip()
+
+
 def summarize_news(category: str, items: list[dict], chosen_elsewhere: list[str]) -> str:
     """将真实新闻列表交给 DeepSeek 总结为 3-5 条热点"""
     if not items:
@@ -244,31 +282,9 @@ def summarize_news(category: str, items: list[dict], chosen_elsewhere: list[str]
         f"真实新闻列表：\n\n{news_text}"
     )
 
-    # 旧模型名 deepseek-chat 已于 2026-07-24 下线；新模型默认带思考，这里关掉，保持原来的直接输出
     for attempt in (1, 2):
-        resp = requests.post(
-            f"{DEEPSEEK_BASE}/chat/completions",
-            headers={
-                "Authorization": f"Bearer {DEEPSEEK_API_KEY}",
-                "Content-Type": "application/json",
-            },
-            json={
-                "model": DEEPSEEK_MODEL,
-                "thinking": {"type": "disabled"},
-                "messages": [
-                    {
-                        "role": "system",
-                        "content": "你是一个严谨的新闻编辑。你只基于用户提供的真实新闻源进行总结，绝不编造任何内容。输出使用中文。",
-                    },
-                    {"role": "user", "content": prompt},
-                ],
-                "temperature": 0.3,
-                "max_tokens": 4096,
-            },
-            timeout=120,
-        )
-        resp.raise_for_status()
-        text = (resp.json()["choices"][0]["message"].get("content") or "").strip()
+        text = deepseek_chat("你是一个严谨的新闻编辑。你只基于用户提供的真实新闻源进行总结，绝不编造任何内容。输出使用中文。",
+                             prompt)
         # 合格的输出至少有一个"### "标题，并且引用了列表里的真实链接
         if "### " in text and picked_items(text, items):
             return text
@@ -288,6 +304,49 @@ def picked_items(text: str, items: list[dict]) -> list[dict]:
     """从模型输出里认出它选中的新闻（按链接对回原始条目）"""
     links = set(re.findall(r"\]\((https?://[^)\s]+)\)", text))
     return [it for it in items if it["link"] in links]
+
+
+# ---------------------------------------------------------------------------
+# 今日新闻词汇
+# ---------------------------------------------------------------------------
+def is_english(text: str) -> bool:
+    return len(re.findall(r"[A-Za-z]", text)) > len(text) * 0.5
+
+
+def vocab_section(chosen: list[dict], learned: list[str]) -> tuple[str, list[str]]:
+    """从今天选中的英文新闻原文（标题+摘要）里挑词，返回推送用的 Markdown 和挑中的词"""
+    english = [c for c in chosen if is_english(c["title"])]
+    if not english:
+        return "", []
+
+    material = "\n\n".join(f"{i}. {c['title']}\n   {c['description']}" for i, c in enumerate(english, 1))
+    prompt = (
+        f"下面是今天推送的英文新闻原文（标题和摘要）。请从中挑 {VOCAB_COUNT} 个值得中国英语学习者积累的单词或短语。\n\n"
+        f"挑选要求：\n"
+        f"1. 适合四六级以上水平，新闻和职场里常用；优先选短语搭配和有引申义的词。\n"
+        f"2. 不要人名、公司名、地名、产品名，也不要 the、company 这类太简单的词。\n"
+        f"3. 最近已经学过的不要再选：{', '.join(learned) or '（无）'}\n"
+        f"4. sentence 必须从下面原文里原样摘出包含这个词的那句或那段（可截断但不得改写）。\n\n"
+        f'只输出 JSON：{{"words": [{{"word": "原形", "phonetic": "美式音标，不带斜杠", '
+        f'"meaning": "中文释义，结合原文语境", "sentence": "原文句子", "sentence_zh": "句子中文翻译"}}]}}\n\n'
+        f"新闻原文：\n\n{material}"
+    )
+    data = json.loads(deepseek_chat("你是一位英语老师，擅长从真实新闻里给学生挑词。", prompt, json_mode=True))
+
+    # 原句必须真的出自原文，防止模型自己造句
+    plain = material.lower()
+    words = [w for w in data.get("words", [])
+             if w.get("word") and w.get("sentence") and w["sentence"].lower().strip(" .…\"'") in plain
+             and w["word"].lower() not in {x.lower() for x in learned}]
+    if not words:
+        return "", []
+
+    lines = ["## 📖 今日新闻词汇"]
+    for i, w in enumerate(words, 1):
+        phonetic = f" /{w['phonetic'].strip('/ ')}/" if w.get("phonetic") else ""
+        lines.append(f"**{i}. {w['word']}**{phonetic} — {w.get('meaning', '')}\n"
+                     f"> {w['sentence']}\n>\n> {w.get('sentence_zh', '')}")
+    return "\n\n".join(lines), [w["word"] for w in words]
 
 
 # ---------------------------------------------------------------------------
@@ -352,6 +411,17 @@ def main() -> None:
     dist = Counter(c["source"] for c in chosen)
     footer = "📊 今日来源分布：" + " · ".join(f"{s} {n}" for s, n in dist.most_common()) if dist else ""
     body = "\n\n---\n\n".join(sections) + (f"\n\n---\n\n{footer}" if footer else "")
+
+    # 词汇板块失败不影响新闻推送
+    vocab = load_vocab()
+    new_words: list[str] = []
+    try:
+        vocab_text, new_words = vocab_section(chosen, [v["word"] for v in vocab])
+        if vocab_text:
+            body += f"\n\n---\n\n{vocab_text}"
+        print(f"📖 今日词汇 {len(new_words)} 个：{', '.join(new_words)}")
+    except Exception as exc:
+        print(f"   ⚠️ 词汇板块失败，跳过：{exc}")
     title = f"每日热点速递 | {today}"
 
     if args.dry_run:
@@ -365,6 +435,7 @@ def main() -> None:
     date = datetime.now(timezone.utc).date().isoformat()
     save_history(history + [{"date": date, "title": c["title"], "link": c["link"]} for c in chosen])
     print(f"📝 已记录今日推送 {len(chosen)} 条")
+    save_vocab(vocab + [{"date": date, "word": w} for w in new_words])
 
 
 if __name__ == "__main__":

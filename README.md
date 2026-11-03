@@ -11,6 +11,7 @@
 - **来源**：AI（TechCrunch AI、The Verge AI、MIT 科技评论、量子位）；科技（The Verge、Ars Technica、BBC、IT之家）；金融（CNBC、MarketWatch、华尔街见闻、FT中文网、BBC 商业）。在 `main.py` 的 `RSS_FEEDS` 里增删。
 - **不重复**：推过的新闻记在 `history.json`（保留 7 天，Actions 运行后自动提交）；同一事件只在一个栏目出现；导购促销稿会被过滤。
 - **不偏科**：每个来源最多给模型 12 条，同一来源最多选 2 条，推送末尾附"今日来源分布"。
+- **学英语**：推送最后附「今日新闻词汇」，从当天选中的英文新闻原文里挑 6-8 个词，带音标、中文释义和原句；30 天内学过的词记在 `vocab.json`，不会重复。原句会核对是否真的出自原文。
 - 本地预览：`python main.py --no-llm` 只看候选（不需要 Key），`python main.py --dry-run` 生成摘要但不推送。
 
 ## 快速开始
