@@ -1,95 +1,5 @@
 [
  {
-  "date": "2026-11-01",
-  "title": "清华姚期智团队新作：代数世界模型，让AI像牛顿一样思考",
-  "link": "https://www.qbitai.com/2026/11/507031.html"
- },
- {
-  "date": "2026-11-01",
-  "title": "Judge allows NAACP lawsuit over xAI data center pollution to move forward",
-  "link": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/"
- },
- {
-  "date": "2026-11-01",
-  "title": "OpenAI reportedly lowers funding target for new round",
-  "link": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/"
- },
- {
-  "date": "2026-11-01",
-  "title": "刚刚，DeepSeek重磅开源：Agent底座架构！",
-  "link": "https://www.qbitai.com/2026/10/506904.html"
- },
- {
-  "date": "2026-11-01",
-  "title": "OpenAI、谷歌、微软和 Anthropic 联手推行 AI 数据抓取退出标准",
-  "link": "https://www.ithome.com/1/020/837.htm"
- },
- {
-  "date": "2026-11-01",
-  "title": "长鑫科技：2026 年 LPDDR 系列产品实现 781.91 亿元收入，占营业收入比例 52.02%",
-  "link": "https://www.ithome.com/1/020/832.htm"
- },
- {
-  "date": "2026-11-01",
-  "title": "Binance CEO says 90 percent of stolen assets have been ‘replenished’",
-  "link": "https://www.theverge.com/tech/1024091/binance-ceo-90-percent-stolen-crypto"
- },
- {
-  "date": "2026-11-01",
-  "title": "Windows 11 tries new shortcuts for Xbox gaming mode and search",
-  "link": "https://www.theverge.com/tech/1024058/windows-11-search-improvements-xbox-quick-settings"
- },
- {
-  "date": "2026-11-01",
-  "title": "Qt 推出零代码嵌入式界面设计工具 Clate，设计成果可直接导出 QML 代码",
-  "link": "https://www.ithome.com/1/020/821.htm"
- },
- {
-  "date": "2026-11-01",
-  "title": "China’s Xi says strict party governance has positive impact, does not stifle growth",
-  "link": "https://www.scmp.com/news/china/politics/article/3372901/chinas-xi-says-strict-party-governance-has-positive-impact-does-not-stifle-growth"
- },
- {
-  "date": "2026-11-01",
-  "title": "新华社受权全文播发《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》和习近平总书记所作的《关于〈中共中央关于持之以恒推进全面从严治党若干重大问题的决定〉的说明》",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-01/10724499.shtml"
- },
- {
-  "date": "2026-11-01",
-  "title": "G20 foreign ministers end Atlanta meeting without consensus on key issues",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3372855/g20-foreign-ministers-end-atlanta-meeting-without-consensus-key-issues"
- },
- {
-  "date": "2026-11-01",
-  "title": "China narrows the path to elite official training scheme for citizens graduating overseas",
-  "link": "https://www.scmp.com/news/china/politics/article/3372827/china-narrows-path-elite-official-training-scheme-citizens-graduating-overseas"
- },
- {
-  "date": "2026-11-01",
-  "title": "Binance resumes withdrawals following $6.3 billion hack, says 90% of stolen user assets are covered",
-  "link": "https://www.cnbc.com/2026/10/31/binance-hack-asset-coverage-withdrawals.html"
- },
- {
-  "date": "2026-11-01",
-  "title": "90天暴增近1万亿！AI表外负债悄然突破4.1万亿美元",
-  "link": "https://wallstreetcn.com/articles/3784949"
- },
- {
-  "date": "2026-11-01",
-  "title": "下周重磅日程：聚焦美国中选与中国重磅金融会议，非农、AMD和苹果财报齐至",
-  "link": "https://wallstreetcn.com/articles/3784849"
- },
- {
-  "date": "2026-11-01",
-  "title": "一生难愈：高盛发现被AI取代的工人通常再就业困难，且往往落入AI的下一个猎场",
-  "link": "https://wallstreetcn.com/articles/3784943"
- },
- {
-  "date": "2026-11-01",
-  "title": "谁能阻止科技股下跌？野村：中选没有用，只有美联储！",
-  "link": "https://wallstreetcn.com/articles/3784939"
- },
- {
   "date": "2026-11-02",
   "title": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
   "link": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/"
@@ -688,5 +598,100 @@
   "date": "2026-11-08",
   "title": "科技股“黑色一周”之后，华尔街高呼“抄底”",
   "link": "https://wallstreetcn.com/articles/3785466"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "Apple is racing to make Siri more agentic",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满",
+  "link": "https://www.qbitai.com/2026/11/507843.html"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "Elvis and Eminem rights holders are suing Suno",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "千问办公2.0发布，首个支持多人与Agent协作的Team Agent来了",
+  "link": "https://www.qbitai.com/2026/11/508694.html"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "Government 'looking seriously' at banning under-16s from Vinted and eBay",
+  "link": "https://www.bbc.co.uk/news/articles/cmzxjvpqrjxro?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "背屏机型首次走向国际舞台：小米 18 Pro 系列将于巴黎时间 11 月 17 日发布",
+  "link": "https://www.ithome.com/1/024/448.htm"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "Epic Games Launcher is coming to SteamOS",
+  "link": "https://www.theverge.com/games/1029557/epic-games-launcher-is-coming-to-steamos"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "Nvidia is investigating Jensen Huang’s relationship with an alleged Chinese spy",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "AMD 显卡驱动被曝 SSD 持续写入 Bug：最高每天 432GB，官方已着手调查",
+  "link": "https://www.ithome.com/1/024/435.htm"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "Congress is coming back to Washington. Here's what to expect",
+  "link": "https://www.npr.org/2026/11/09/nx-s1-6030633/congress-is-coming-back-to-washington-heres-what-to-expect"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "受权发布丨中医药传统知识保护条例",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-09/10728960.shtml"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "Supreme Court weighs effort to shield federal law enforcement as ICE complaints rise",
+  "link": "https://www.npr.org/2026/11/09/nx-s1-6013575/supreme-court-federal-law-enforcement-prison-rights"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "外交部：中方在美国输华芯片问题上的立场是一贯的",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-09/10728872.shtml"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "The market’s correction is entering its final phase — but wait before buying the dip, says Morgan Stanley chief strategist",
+  "link": "https://www.marketwatch.com/story/the-markets-correction-is-entering-its-final-phase-but-wait-before-buying-the-dip-says-morgan-stanley-chief-strategist-2c1be13e?mod=mw_rss_topstories"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "Until sentiment in the AI trade improves, Citi tells investors it’s better to sit out the global tech trade",
+  "link": "https://www.marketwatch.com/story/until-sentiment-in-the-ai-trade-improves-citi-tells-investors-its-better-to-sit-out-the-global-tech-trade-ed939f30?mod=mw_rss_topstories"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "中国10月CPI小幅降低",
+  "link": "https://www.ftchinese.com/story/001111313"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "软银为美国数据中心业务放缓制定预案，考虑转向其他国家",
+  "link": "https://wallstreetcn.com/articles/3785567"
+ },
+ {
+  "date": "2026-11-09",
+  "title": "黄仁勋丑闻搅动市场，英伟达美股盘前跌近5%，美股期货小幅上涨，油价回落",
+  "link": "https://wallstreetcn.com/articles/3785518"
  }
 ]
