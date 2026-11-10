@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-02",
-  "title": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
-  "link": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/"
- },
- {
-  "date": "2026-11-02",
-  "title": "OpenAI重写大模型法则，第一条：忠于人类！！",
-  "link": "https://www.qbitai.com/2026/11/507225.html"
- },
- {
-  "date": "2026-11-02",
-  "title": "GPT-6.2 Astra开启灰测！Claude Mythos 5.5同日曝光",
-  "link": "https://www.qbitai.com/2026/11/507082.html"
- },
- {
-  "date": "2026-11-02",
-  "title": "三年前布局，今年爆火丨西湖大学成立新中心",
-  "link": "https://www.qbitai.com/2026/11/507076.html"
- },
- {
-  "date": "2026-11-02",
-  "title": "Claude紧急叫停！暗改Harness禁止逆向游戏",
-  "link": "https://www.qbitai.com/2026/11/507038.html"
- },
- {
-  "date": "2026-11-02",
-  "title": "Binance users withdraw $3.6bn after largest-ever crypto hack",
-  "link": "https://www.bbc.co.uk/news/articles/cwj34gdmnly4o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-02",
-  "title": "Meta 调整 VR 硬件优先级：Quest 头显销量下滑，AI 智能眼镜增长强劲",
-  "link": "https://www.ithome.com/1/021/231.htm"
- },
- {
-  "date": "2026-11-02",
-  "title": "谷歌母公司 Alphabet 年内第二次发行欧元债券，检验市场对其 AI 投入信心",
-  "link": "https://www.ithome.com/1/021/230.htm"
- },
- {
-  "date": "2026-11-02",
-  "title": "450 亿美元 2 座晶圆厂：美国得州谢尔曼收获国际半导体业者建厂意向",
-  "link": "https://www.ithome.com/1/021/189.htm"
- },
- {
-  "date": "2026-11-02",
-  "title": "Counterpoint 数据：智能手机 SoC 出货量 2026Q3 萎缩 21%，苹果市占逼近高通",
-  "link": "https://www.ithome.com/1/021/118.htm"
- },
- {
-  "date": "2026-11-02",
-  "title": "持续整治“AI魔改” 10月清理违规视频1.1万余条",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-02/10724895.shtml"
- },
- {
-  "date": "2026-11-02",
-  "title": "习近平对进一步做好黄河保护治理工作作出重要指示",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-02/10724832.shtml"
- },
- {
-  "date": "2026-11-02",
-  "title": "习近平同阿曼苏丹海赛姆会谈",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-02/10724814.shtml"
- },
- {
-  "date": "2026-11-02",
-  "title": "Judge tosses Trump's attempt to block Alaska Senate results if GOP incumbent loses",
-  "link": "https://www.npr.org/2026/11/01/nx-s1-6023766/doj-alaska-lawsuit-senate-race-dan-sullivan"
- },
- {
-  "date": "2026-11-02",
-  "title": "China’s fifth plenum: Communist Party pledges to reach deeper into tech, digital platforms",
-  "link": "https://www.scmp.com/news/china/politics/article/3372899/communist-party-pledges-reach-deeper-chinas-tech-digital-platform-sectors"
- },
- {
-  "date": "2026-11-02",
-  "title": "全球科技股反弹，纳指期货涨超1%，WTI原油日内下跌4%，金价上涨0.8%",
-  "link": "https://wallstreetcn.com/articles/3784983"
- },
- {
-  "date": "2026-11-02",
-  "title": "央行明日开展证券、基金、保险公司互换便利操作，申报额度超1000亿元、远超前两次",
-  "link": "https://wallstreetcn.com/articles/3784992"
- },
- {
-  "date": "2026-11-02",
-  "title": "午后拉升！沪指重上3600点，传媒掀涨停潮，券商、金融科技爆发，恒科指涨超2%，权重科网股集体大涨",
-  "link": "https://wallstreetcn.com/articles/3784968"
- },
- {
-  "date": "2026-11-02",
-  "title": "美股现“隐形熊市”？10月AI股大跌13%、“标普500剔除AI”后创下新高",
-  "link": "https://wallstreetcn.com/articles/3784984"
- },
- {
-  "date": "2026-11-02",
-  "title": "报道：美方推动俄气经乌克兰管道恢复对欧销售，拟促成俄乌能源停火",
-  "link": "https://wallstreetcn.com/articles/3784980"
- },
- {
   "date": "2026-11-03",
   "title": "Apple Watch’s AI features for rewinding and recapping conversations begin beta testing",
   "link": "https://techcrunch.com/2026/11/02/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing/"
@@ -693,5 +593,105 @@
   "date": "2026-11-09",
   "title": "黄仁勋丑闻搅动市场，英伟达美股盘前跌近5%，美股期货小幅上涨，油价回落",
   "link": "https://wallstreetcn.com/articles/3785518"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Anthropic reportedly plans to move forward with IPO plans",
+  "link": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Nancy Pelosi’s replacement is ready to regulate AI",
+  "link": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
+  "link": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
+  "link": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Disney and Adobe are building generative AI tools together",
+  "link": "https://www.theverge.com/tech/1029773/disney-adobe-generative-ai-partnership"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Australia considers criminal penalties for rogue AI in wake of OpenAI hack",
+  "link": "https://www.bbc.co.uk/news/articles/cmp3g37l566po?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Claude Code is accidentally exposing secrets all over GitHub",
+  "link": "https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Apple’s $50 Intelligence Usage Packs extend access to some AI features",
+  "link": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Nvidia CEO's affair becomes a national security problem",
+  "link": "https://arstechnica.com/tech-policy/2026/11/ceo-jensen-huang-admits-affair-as-nvidia-probes-possible-chinese-espionage/"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Instagram’s Effect Builder makes new filters from AI prompts",
+  "link": "https://www.theverge.com/tech/1030061/instagram-ai-effect-builder-filters"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "House Republicans to elect a new leader as they look to rebuild from midterm defeat",
+  "link": "https://www.npr.org/2026/11/10/nx-s1-6030988/gop-leadership-election-steve-scalise-jim-jordan"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "中国牵头制定的光栅扫描激光显示国际标准发布",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-10/10729550.shtml"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "中国医疗器械国际标准提案获批立项数量创历史同期新高",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-10/10729565.shtml"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "Thomas Massie files articles of impeachment against Defense Secretary Pete Hegseth",
+  "link": "https://www.npr.org/2026/11/09/nx-s1-6034483/thomas-massie-impeachment-pete-hegseth"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "US Congress ramps up pressure on Nvidia’s Jensen Huang over alleged China spy links",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3373853/us-congress-ramps-pressure-nvidias-jensen-huang-over-alleged-china-spy-links"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "第三批互惠便利资金“火线入市”，至少10家券商官宣买入股票",
+  "link": "https://wallstreetcn.com/articles/3785655"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "A key report for where inflation stood in October comes out Tuesday. Here's what to expect",
+  "link": "https://www.cnbc.com/2026/11/09/october-cpi-report-2026-inflation.html"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "纳指期货跳水！沃勒释放美联储“最鹰信号”：若通胀居高不下，12月应加息50基点，需收回此前“三次预防性降息”",
+  "link": "https://wallstreetcn.com/articles/3785652"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "PepsiCo to cut about 1,000 jobs as North American business struggles",
+  "link": "https://www.cnbc.com/2026/11/09/pepsico-north-america-job-cuts.html"
+ },
+ {
+  "date": "2026-11-10",
+  "title": "软银两年来首次季度亏损！AI暴跌重创愿景基金，美国数据中心项目遭巨额减值",
+  "link": "https://wallstreetcn.com/articles/3785648"
  }
 ]
