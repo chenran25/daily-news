@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-03",
-  "title": "Apple Watch’s AI features for rewinding and recapping conversations begin beta testing",
-  "link": "https://techcrunch.com/2026/11/02/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing/"
- },
- {
-  "date": "2026-11-03",
-  "title": "Anthropic clamps down on Claude’s AI video game clones",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones"
- },
- {
-  "date": "2026-11-03",
-  "title": "How “reverse game theory” could keep AI agents in check",
-  "link": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/"
- },
- {
-  "date": "2026-11-03",
-  "title": "OpenAI pitches data center power plants as a way to protect nearby areas",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program"
- },
- {
-  "date": "2026-11-03",
-  "title": "Anthropic warns that it’s very close to RSI capability, aka self-building AI",
-  "link": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/"
- },
- {
-  "date": "2026-11-03",
-  "title": "UK meat industry hit by cyber-attack which targeted European supermarket freezers",
-  "link": "https://www.bbc.co.uk/news/articles/ckq6ndq8l6v0o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-03",
-  "title": "消息称英特尔可能停产 Arc B580 显卡，未来聚焦 Arc Pro B50 等高利润 AI 产品",
-  "link": "https://www.ithome.com/1/021/813.htm"
- },
- {
-  "date": "2026-11-03",
-  "title": "高盛：2030 年全球数据中心容量或达 273GW，五年投资需求约 8.5 万亿美元",
-  "link": "https://www.ithome.com/1/021/809.htm"
- },
- {
-  "date": "2026-11-03",
-  "title": "Meta will end Quest 2 OS updates in 2027",
-  "link": "https://www.theverge.com/tech/1024835/meta-vr-quest-2-pro-os-end-updates"
- },
- {
-  "date": "2026-11-03",
-  "title": "One of Google’s Android partners turned 1.3 million set-top boxes into a botnet",
-  "link": "https://www.theverge.com/1024807/google-botnet-android-tv-shut-down"
- },
- {
-  "date": "2026-11-03",
-  "title": "Control of Congress is at stake today. And, judge to consider motion in Clancy case",
-  "link": "https://www.npr.org/2026/11/03/g-s1-151445/up-first-newsletter-midterms-election-day-iran-war-lindsay-clancy"
- },
- {
-  "date": "2026-11-03",
-  "title": "重庆支持新业态健康发展 给足创新“油门”也备好“刹车”红线",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-03/10725577.shtml"
- },
- {
-  "date": "2026-11-03",
-  "title": "中国专利和商标审查“十五五”规划发布 到2030年审查能力全球领先",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-03/10725566.shtml"
- },
- {
-  "date": "2026-11-03",
-  "title": "海南拟改革医保缴费标准：由“定额制”向“费率制”转型",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-03/10725587.shtml"
- },
- {
-  "date": "2026-11-03",
-  "title": "OpenAI executive urges caution in China-US AI talks, warns of distillation threats",
-  "link": "https://www.scmp.com/news/us/article/3373052/openai-executive-urges-caution-china-us-ai-talks-warns-distillation-threats"
- },
- {
-  "date": "2026-11-03",
-  "title": "下一个英特尔？华尔街对AMD的期望已高得危险，普通业绩将难逃抛售",
-  "link": "https://wallstreetcn.com/articles/3785096"
- },
- {
-  "date": "2026-11-03",
-  "title": "美股AI向下，老登向上！伯克希尔又新高了",
-  "link": "https://wallstreetcn.com/articles/3785093"
- },
- {
-  "date": "2026-11-03",
-  "title": "Oil prices climb after U.S. strikes Iran's Qeshm Island",
-  "link": "https://www.cnbc.com/2026/11/03/oil-prices-climb-after-us-reportedly-strikes-irans-qeshm-island.html"
- },
- {
-  "date": "2026-11-03",
-  "title": "辉瑞Q3营收、利润双双超预期，上调全年营收指引，减肥药与抗癌药成增长新引擎 | 财报见闻",
-  "link": "https://wallstreetcn.com/articles/3785090"
- },
- {
-  "date": "2026-11-03",
-  "title": "Apple's John Ternus faces early test as global memory crisis hurts profits",
-  "link": "https://www.cnbc.com/2026/11/03/apple-earnings-john-ternus-faces-first-test-amid-high-memory-costs.html"
- },
- {
   "date": "2026-11-05",
   "title": "百度开源文心5.5 Flash Base，多基准测试刷新同尺寸模型 SOTA",
   "link": "https://www.qbitai.com/2026/11/507787.html"
@@ -693,5 +593,105 @@
   "date": "2026-11-10",
   "title": "软银两年来首次季度亏损！AI暴跌重创愿景基金，美国数据中心项目遭巨额减值",
   "link": "https://wallstreetcn.com/articles/3785648"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "ChatGPT is getting verified AI ‘Business Agents’",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
+  "link": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "Anthropic has its own AI-powered office suite now",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "Google releases Gemini 4 Carbon with agent ‘swarm’ feature",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "Anthropic sets IPO price range of $70 to $78 per share to reach an implied valuation of $1.404 trillion",
+  "link": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "Microsoft’s DLSS competitor is out for the Xbox Ally X and works in handheld mode",
+  "link": "https://www.theverge.com/tech/1031446/microsoft-automatic-super-resolution-auto-sr-upscaling"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "Oura is acquiring medical AI chatbot startup Counsel Health",
+  "link": "https://www.theverge.com/gadgets/1031284/oura-counsel-health-acquisition"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "Sony cancels live-service shooter Fairgames",
+  "link": "https://www.theverge.com/games/1031242/sony-playstation-fairgames-canceled"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
+  "link": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "AMD 宣布 EPYC 9006 SP7 处理器上市发货，支持 16 通道 DDR5 内存",
+  "link": "https://www.ithome.com/1/025/621.htm"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "Bessent urges US, China to ‘de-risk, not decouple’ as Xie points to ‘red lines’",
+  "link": "https://www.scmp.com/news/us/article/3374011/bessent-urges-us-china-de-risk-not-decouple-xie-points-red-lines"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "Deal vs deal? US, China trade calls to honour commitments before Xi-Trump summit",
+  "link": "https://www.scmp.com/news/us/diplomacy/article/3374008/deal-vs-deal-us-china-trade-calls-honour-commitments-trump-xi-summit"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "China, Russia and US try to nail down AI nuclear agenda in time for Apec talks",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3374003/china-russia-and-us-try-nail-down-ai-nuclear-agenda-time-apec-talks"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "七部门印发规定 进一步规范和加强工程技术人员继续教育工作",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-11/10730264.shtml"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "两部门：到2030年人工智能深度融入自然资源管理全链条",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-11/10730252.shtml"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "AI交易回暖，美股盘前存储、光通信普涨，CoreWeave暴涨17%，英伟达涨4%，油价反弹",
+  "link": "https://wallstreetcn.com/articles/3785732"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "“过剩交易”卷土重来！摩根大通：美伊若达成协议，布油或跌至70美元中段",
+  "link": "https://wallstreetcn.com/articles/3785726"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "White House vows to press ahead with tariffs despite midterm backlash over rising prices",
+  "link": "https://www.cnbc.com/2026/11/10/trump-tariffs-midterms-gary-cohn-inflation.html"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "平头哥分拆上市值多少？大摩给出最高830亿美元估值",
+  "link": "https://wallstreetcn.com/articles/3785719"
+ },
+ {
+  "date": "2026-11-11",
+  "title": "US inflation higher than expected in October - here's what is happening with prices",
+  "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
  }
 ]
