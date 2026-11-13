@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-05",
-  "title": "百度开源文心5.5 Flash Base，多基准测试刷新同尺寸模型 SOTA",
-  "link": "https://www.qbitai.com/2026/11/507787.html"
- },
- {
-  "date": "2026-11-05",
-  "title": "ChatGPT will now make you animated GIFs",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6"
- },
- {
-  "date": "2026-11-05",
-  "title": "Meta acquires AI coding startup Conductor",
-  "link": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/"
- },
- {
-  "date": "2026-11-05",
-  "title": "Uber only fulfilled 4 rides from AI agents last quarter",
-  "link": "https://www.theverge.com/transportation/1026306/uber-ai-agents-q3-earnings-disintermediation"
- },
- {
-  "date": "2026-11-05",
-  "title": "Google faces backlash for plan that would turn off Search for schools that restrict AI",
-  "link": "https://techcrunch.com/2026/11/04/google-faces-backlash-for-plan-that-would-turn-off-search-for-schools-that-restrict-ai/"
- },
- {
-  "date": "2026-11-05",
-  "title": "Hackers exploited iOS and Android flaws to infect phones",
-  "link": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/"
- },
- {
-  "date": "2026-11-05",
-  "title": "French blood storage impacted by freezer hacks as theories swirl about culprits",
-  "link": "https://www.bbc.co.uk/news/articles/c8vgxyvz6y9ro?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-05",
-  "title": "Qualcomm is betting big on data centers as smartphone sales sink",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1026867/qualcomm-earnings-data-centers"
- },
- {
-  "date": "2026-11-05",
-  "title": "AMD's record quarter: Data center business doubles, while gaming craters",
-  "link": "https://arstechnica.com/gadgets/2026/11/amds-record-quarter-data-center-business-doubles-while-gaming-craters/"
- },
- {
-  "date": "2026-11-05",
-  "title": "全球首次展示，高通在进博会公开全球首个 6G 终端原型机",
-  "link": "https://www.ithome.com/1/022/906.htm"
- },
- {
-  "date": "2026-11-05",
-  "title": "李强签署国务院令 公布《国务院关于修改和废止部分行政法规的决定》",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-05/10726752.shtml"
- },
- {
-  "date": "2026-11-05",
-  "title": "海南：中医特色诊疗医保报销比例提高5至10个百分点",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-05/10726710.shtml"
- },
- {
-  "date": "2026-11-05",
-  "title": "Data centre dissent: why American voters aren’t buying Trump’s China AI pitch",
-  "link": "https://www.scmp.com/news/us/us-elections/article/3373322/costs-above-competition-why-us-voters-arent-buying-trumps-china-ai-pitch"
- },
- {
-  "date": "2026-11-05",
-  "title": "China, US defence officials agree to improve ‘communication’ to reduce risks",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3373321/china-us-defence-officials-agree-improve-communication-reduce-risks"
- },
- {
-  "date": "2026-11-05",
-  "title": "5 takeaways from US midterms as Democrats sweep Congress and Trump faces Iran reckoning",
-  "link": "https://www.scmp.com/news/us/us-elections/article/3373318/five-takeaways-us-midterms-democrats-sweep-congress-and-trump-faces-iran-reckoning"
- },
- {
-  "date": "2026-11-05",
-  "title": "Dow scores its best day in 18 months in a broad relief rally after Democrats sweep to power in Congress",
-  "link": "https://www.marketwatch.com/story/dow-scores-its-best-day-in-18-months-in-a-broad-relief-rally-after-democrats-sweep-to-power-in-congress-d7348fc0?mod=mw_rss_topstories"
- },
- {
-  "date": "2026-11-05",
-  "title": "美国中选重塑伊朗局势？花旗：短期反复、长期降温，明年布油或跌破70美元",
-  "link": "https://wallstreetcn.com/articles/3785267"
- },
- {
-  "date": "2026-11-05",
-  "title": "美国中选“输赢已定”：AI硬件重挫，光通信美股盘前普跌，高通跌超9%，黄金突破4100美元",
-  "link": "https://wallstreetcn.com/articles/3785235"
- },
- {
-  "date": "2026-11-05",
-  "title": "中选靴子落地后，华尔街集体转向看多美股",
-  "link": "https://wallstreetcn.com/articles/3785264"
- },
- {
-  "date": "2026-11-05",
-  "title": "中国加大股市救市力度",
-  "link": "https://www.ftchinese.com/story/001111281"
- },
- {
   "date": "2026-11-06",
   "title": "Perplexity launches its own take on AI agents for work",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work"
@@ -793,5 +693,100 @@
   "date": "2026-11-12",
   "title": "黄仁勋丑闻冲击，英伟达美股盘前大跌7%，存储、光通信普跌，黄金再跌破4000关口，油价连续两日反弹",
   "link": "https://wallstreetcn.com/articles/3785806"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "Google’s new Gemini model is better at understanding complicated questions",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "The unfolding Jensen Huang scandal: a timeline",
+  "link": "https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "Anthropic启动IPO路演，估值已缩水6000亿美元",
+  "link": "https://www.qbitai.com/2026/11/509381.html"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "AI chatbots are recommending fake retail websites, study finds",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
+  "link": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "GPs, police and pharmacies among UK services affected by Microsoft outage",
+  "link": "https://www.bbc.co.uk/news/articles/c6vg2ljjpj32o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "Humble Bundle redesign removes two-factor verification from settings",
+  "link": "https://www.theverge.com/games/1032659/humble-bundle-redesign-two-factor-verification-security-settings"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "英国在数据中心上对自由放任说不，避免重演美国式争议",
+  "link": "https://www.ithome.com/1/026/875.htm"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "今年下半年唯一国产旗舰机：消息称华为 Pura X View 阔直板激活销量破百万",
+  "link": "https://www.ithome.com/1/026/869.htm"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "日月光高雄路竹厂一期启用、二期动土，1000 亿新台币扩产先进封装",
+  "link": "https://www.ithome.com/1/026/867.htm"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "国家卫健委：中国严禁任何形式代孕",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-13/10731642.shtml"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "十四届全国人大环境与资源保护委员会副主任委员王忠林接受审查调查",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-13/10731620.shtml"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "Chris Van Hollen says he will challenge Chuck Schumer for Senate majority leader",
+  "link": "https://www.npr.org/2026/11/12/nx-s1-6039357/chris-van-hollen-chuck-schumer-senate-majority-leader"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "US invests in Peru’s Callao as port battle with China’s Chancay megaport continues",
+  "link": "https://www.scmp.com/news/us/diplomacy/article/3374267/us-invests-perus-callao-port-battle-chinas-chancay-megaport-continues"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "White House discussing Howard Lutnick’s future as commerce secretary, sources say",
+  "link": "https://www.scmp.com/news/world/united-states-canada/article/3374266/white-house-discussing-howard-lutnicks-future-commerce-secretary-sources-say"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "中国10月新增社融1.15万亿元，人民币贷款减少1000亿元，M2同比增长7.1%",
+  "link": "https://wallstreetcn.com/articles/3785892"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "The Fed expected rate cuts this year. Now it’s bracing for another inflation fight",
+  "link": "https://www.cnbc.com/2026/11/13/us-inflation-outlook-federal-reserve-rate-hike.html"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "黄仁勋辞职拖累AI交易，美股三大期指集体下跌，英伟达盘前企稳，布油反弹突破96美元",
+  "link": "https://wallstreetcn.com/articles/3785885"
+ },
+ {
+  "date": "2026-11-13",
+  "title": "美国财政再亮红灯：10月赤字创历史同期新高，过去一年28%的税收拿去付利息",
+  "link": "https://wallstreetcn.com/articles/3785882"
  }
 ]
