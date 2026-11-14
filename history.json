@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-06",
-  "title": "Perplexity launches its own take on AI agents for work",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work"
- },
- {
-  "date": "2026-11-06",
-  "title": "Meta warns that election backlash against data centers could make AI expansion harder",
-  "link": "https://techcrunch.com/2026/11/05/metas-warns-that-election-backlash-against-data-centers-could-make-ai-expansion-harder/"
- },
- {
-  "date": "2026-11-06",
-  "title": "Claude AI can plug directly into your bank account",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance"
- },
- {
-  "date": "2026-11-06",
-  "title": "OpenAI president Greg Brockman says company could be IPO ready in 2027",
-  "link": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/"
- },
- {
-  "date": "2026-11-06",
-  "title": "OpenAI says its new cybersecurity model is better at not hacking other companies",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch"
- },
- {
-  "date": "2026-11-06",
-  "title": "Blue Origin says it is building a higher-performing rocket engine at 1/4 the cost",
-  "link": "https://arstechnica.com/space/2026/11/blue-origin-announces-rocket-upgrades-aimed-at-lower-costs-more-performance/"
- },
- {
-  "date": "2026-11-06",
-  "title": "Elon Musk appears to signal the end of the road for Cybertruck",
-  "link": "https://www.bbc.co.uk/news/articles/cq1j33w7d232o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-06",
-  "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
-  "link": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/"
- },
- {
-  "date": "2026-11-06",
-  "title": "Global tech stocks plunge as US midterms add to AI slowdown fears",
-  "link": "https://www.bbc.co.uk/news/articles/cmn04705rd8jo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-06",
-  "title": "The New York Times is in talks to buy Letterboxd for around $330 million",
-  "link": "https://www.theverge.com/news/1028375/the-new-york-times-letterboxd-acquisition-report"
- },
- {
-  "date": "2026-11-06",
-  "title": "The new anti-corruption law arming Beijing with wide global enforcement powers",
-  "link": "https://www.scmp.com/news/china/politics/article/3373519/new-anti-corruption-law-arms-beijing-expansive-global-enforcement-powers"
- },
- {
-  "date": "2026-11-06",
-  "title": "EU-China truce under strain as both sides brace for potential trade war",
-  "link": "https://www.scmp.com/news/china/article/3373493/eu-china-trade-truce-under-strain-both-sides-brace-potential-trade-war"
- },
- {
-  "date": "2026-11-06",
-  "title": "Chances are, US-China truce will be extended at Shenzhen Apec summit",
-  "link": "https://www.scmp.com/opinion/china-opinion/article/3373140/chances-are-us-china-truce-will-be-extended-shenzhen-apec-summit"
- },
- {
-  "date": "2026-11-06",
-  "title": "How Democrats plan to investigate the Trump administration after their midterm wins",
-  "link": "https://www.npr.org/2026/11/05/nx-s1-6029639/how-democrats-plan-to-investigate-the-trump-administration-after-their-midterm-wins"
- },
- {
-  "date": "2026-11-06",
-  "title": "US sanctions Chinese firms over alleged military supplies to Cuba",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3373462/us-sanctions-chinese-firms-over-alleged-military-supplies-cuba"
- },
- {
-  "date": "2026-11-06",
-  "title": "Oil prices set for sharp weekly fall after midterm elections as investors weigh Iran conflict risk",
-  "link": "https://www.cnbc.com/2026/11/06/oil-price-today-brent-wti.html"
- },
- {
-  "date": "2026-11-06",
-  "title": "Nasdaq drops into correction territory — here’s what typically happens next",
-  "link": "https://www.cnbc.com/2026/11/05/nasdaq-drops-into-correction-territory-heres-what-typically-happens-next.html"
- },
- {
-  "date": "2026-11-06",
-  "title": "Interest rates hiked to 4% in first increase in over three years",
-  "link": "https://www.bbc.co.uk/news/articles/ck5ynw45jrgqo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-06",
-  "title": "AI股崩跌蔓延至债市，软银美元债领跌",
-  "link": "https://wallstreetcn.com/articles/3785360"
- },
- {
-  "date": "2026-11-06",
-  "title": "韩国救市！三个月内豁免140%信用担保比例维持义务",
-  "link": "https://wallstreetcn.com/articles/3785370"
- },
- {
   "date": "2026-11-07",
   "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation"
@@ -788,5 +688,100 @@
   "date": "2026-11-13",
   "title": "美国财政再亮红灯：10月赤字创历史同期新高，过去一年28%的税收拿去付利息",
   "link": "https://wallstreetcn.com/articles/3785882"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
+  "link": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "黄仁勋辞职，英伟达33年首换帅，市值蒸发超3万亿",
+  "link": "https://www.qbitai.com/2026/11/509995.html"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "AI agent startup LangChain hits $3B valuation",
+  "link": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!",
+  "link": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
+  "link": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "Microsoft says services fully restored after day-long global outage",
+  "link": "https://www.bbc.co.uk/news/articles/c6rrg51rkz09o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "Amazon has a plan to index the world’s online shopping data",
+  "link": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "华为麒麟 9050 系列新马良 GPU、AI ISP 情报公开：实装二代硬件光追，首次实现 2 亿像素融合拍照",
+  "link": "https://www.ithome.com/1/027/181.htm"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "消息称华硕 / 技嘉显卡工厂已执行最新成本价格调整政策：RTX5080 系列涨 1000 元、5060 涨 150 元",
+  "link": "https://www.ithome.com/1/027/178.htm"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "珠宝品牌周生生遭黑客攻击：官网打不开、小程序用不了",
+  "link": "https://www.ithome.com/1/027/176.htm"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "李强同泰国总理阿努廷共同出席中泰企业家座谈会",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-14/10732067.shtml"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "第一观察｜推动构建亚太共同体的中国担当",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-14/10732015.shtml"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "White House confirms US-China-Russia trilateral talks on Apec sidelines",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3374415/white-house-confirms-us-china-russia-trilateral-apec-sidelines"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "Bessent blames US Commerce Department for not restricting Nvidia chip exports to China",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3374409/bessent-blames-us-commerce-department-not-restricting-nvidia-chip-exports-china"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "“坏事全部撞在一起\"，美股却逆势反弹：华尔街上演“无票可卖”式逼空！",
+  "link": "https://wallstreetcn.com/articles/3785940"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "高盛2027年全球股市展望：AI资本开支见顶，盈利增长“大减速”，云巨头成“防御性资产”",
+  "link": "https://wallstreetcn.com/articles/3785935"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "老黄离职后，“大空头”加码做空科技股！警告AI热潮或陷入“牛市陷阱”",
+  "link": "https://wallstreetcn.com/articles/3785936"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "Anthropic上市路演，CEO称“不在乎什么市场条件”，希望“少承诺、多兑现”",
+  "link": "https://wallstreetcn.com/articles/3785931"
+ },
+ {
+  "date": "2026-11-14",
+  "title": "Nvidia stock suffers longest weekly losing streak since 2012 as market value sinks by $1.7 trillion",
+  "link": "https://www.cnbc.com/2026/11/13/nvidia-stock-jensen-affair-ai.html"
  }
 ]
