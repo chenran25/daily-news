@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-10",
-  "title": "Anthropic reportedly plans to move forward with IPO plans",
-  "link": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/"
- },
- {
-  "date": "2026-11-10",
-  "title": "Nancy Pelosi’s replacement is ready to regulate AI",
-  "link": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/"
- },
- {
-  "date": "2026-11-10",
-  "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-  "link": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/"
- },
- {
-  "date": "2026-11-10",
-  "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
-  "link": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/"
- },
- {
-  "date": "2026-11-10",
-  "title": "Disney and Adobe are building generative AI tools together",
-  "link": "https://www.theverge.com/tech/1029773/disney-adobe-generative-ai-partnership"
- },
- {
-  "date": "2026-11-10",
-  "title": "Australia considers criminal penalties for rogue AI in wake of OpenAI hack",
-  "link": "https://www.bbc.co.uk/news/articles/cmp3g37l566po?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-10",
-  "title": "Claude Code is accidentally exposing secrets all over GitHub",
-  "link": "https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/"
- },
- {
-  "date": "2026-11-10",
-  "title": "Apple’s $50 Intelligence Usage Packs extend access to some AI features",
-  "link": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro"
- },
- {
-  "date": "2026-11-10",
-  "title": "Nvidia CEO's affair becomes a national security problem",
-  "link": "https://arstechnica.com/tech-policy/2026/11/ceo-jensen-huang-admits-affair-as-nvidia-probes-possible-chinese-espionage/"
- },
- {
-  "date": "2026-11-10",
-  "title": "Instagram’s Effect Builder makes new filters from AI prompts",
-  "link": "https://www.theverge.com/tech/1030061/instagram-ai-effect-builder-filters"
- },
- {
-  "date": "2026-11-10",
-  "title": "House Republicans to elect a new leader as they look to rebuild from midterm defeat",
-  "link": "https://www.npr.org/2026/11/10/nx-s1-6030988/gop-leadership-election-steve-scalise-jim-jordan"
- },
- {
-  "date": "2026-11-10",
-  "title": "中国牵头制定的光栅扫描激光显示国际标准发布",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-10/10729550.shtml"
- },
- {
-  "date": "2026-11-10",
-  "title": "中国医疗器械国际标准提案获批立项数量创历史同期新高",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-10/10729565.shtml"
- },
- {
-  "date": "2026-11-10",
-  "title": "Thomas Massie files articles of impeachment against Defense Secretary Pete Hegseth",
-  "link": "https://www.npr.org/2026/11/09/nx-s1-6034483/thomas-massie-impeachment-pete-hegseth"
- },
- {
-  "date": "2026-11-10",
-  "title": "US Congress ramps up pressure on Nvidia’s Jensen Huang over alleged China spy links",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3373853/us-congress-ramps-pressure-nvidias-jensen-huang-over-alleged-china-spy-links"
- },
- {
-  "date": "2026-11-10",
-  "title": "第三批互惠便利资金“火线入市”，至少10家券商官宣买入股票",
-  "link": "https://wallstreetcn.com/articles/3785655"
- },
- {
-  "date": "2026-11-10",
-  "title": "A key report for where inflation stood in October comes out Tuesday. Here's what to expect",
-  "link": "https://www.cnbc.com/2026/11/09/october-cpi-report-2026-inflation.html"
- },
- {
-  "date": "2026-11-10",
-  "title": "纳指期货跳水！沃勒释放美联储“最鹰信号”：若通胀居高不下，12月应加息50基点，需收回此前“三次预防性降息”",
-  "link": "https://wallstreetcn.com/articles/3785652"
- },
- {
-  "date": "2026-11-10",
-  "title": "PepsiCo to cut about 1,000 jobs as North American business struggles",
-  "link": "https://www.cnbc.com/2026/11/09/pepsico-north-america-job-cuts.html"
- },
- {
-  "date": "2026-11-10",
-  "title": "软银两年来首次季度亏损！AI暴跌重创愿景基金，美国数据中心项目遭巨额减值",
-  "link": "https://wallstreetcn.com/articles/3785648"
- },
- {
   "date": "2026-11-11",
   "title": "ChatGPT is getting verified AI ‘Business Agents’",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub"
@@ -778,5 +678,105 @@
   "date": "2026-11-17",
   "title": "京东三季度净营收3096亿元，归母净利润同比大增44%，新业务大幅减亏，自由现金流扩大至负239亿元 | 财报见闻",
   "link": "https://wallstreetcn.com/articles/3786098"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Satya Nadella says he’s AGI-pilled now",
+  "link": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Nvidia is abandoning China after Jensen Huang’s ouster",
+  "link": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
+  "link": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
+  "link": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
+  "link": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
+  "link": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "British hacker who stole $11m through text message scheme jailed for six years in US",
+  "link": "https://www.bbc.co.uk/news/articles/cm87987w1qz5o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "San Diego dumps both Flock cameras and smart streetlights",
+  "link": "https://arstechnica.com/tech-policy/2026/11/san-diego-dumps-both-flock-cameras-and-smart-streetlights/"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Security flaw found in Java, world's third-largest programming language",
+  "link": "https://www.bbc.co.uk/news/articles/cke89jevqm1vo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
+  "link": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "US panel proposes tougher AI chip export rules ahead of Xi-Trump talks",
+  "link": "https://www.scmp.com/news/us/article/3374802/us-panel-proposes-tougher-ai-chip-export-rules-ahead-trump-xi-talks"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "（深圳APEC）习近平迎接美国总统特朗普",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-18/10734236.shtml"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "She retired early to care for family. New work rules for food aid disrupted that",
+  "link": "https://www.npr.org/2026/11/18/nx-s1-5954231/snap-work-rules-retirees"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Xi touts China AI amid Shenzhen’s tech showcase",
+  "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3374891/xi-touts-china-ai-amid-shenzhens-tech-showcase"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Xi and Putin say they will seek fairer global order, ahead of trilateral meeting with Trump",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3374840/xi-and-putin-say-they-will-maintain-stable-ties-seek-more-fair-multipolar-world-order"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "腾讯Q3营收同比增8%，资本开支814.3亿元大超预期，WorkBuddy日活破千万，自由现金流延续负值｜财报见闻",
+  "link": "https://wallstreetcn.com/articles/3786186"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "Energy bills forecast to go up by £443 a year from January as UK inflation rises again",
+  "link": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "英伟达炸裂业绩也没能打消疑虑！大空头Burry盯上延期发布的10-Q报告",
+  "link": "https://wallstreetcn.com/articles/3786198"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "The S&P 500 just broke a crucial support level. Here’s what history shows may happen now.",
+  "link": "https://www.marketwatch.com/story/the-s-p-500-just-broke-a-crucial-support-level-heres-what-history-shows-may-happen-now-776f6da2?mod=mw_rss_topstories"
+ },
+ {
+  "date": "2026-11-18",
+  "title": "A股三大股指午后齐涨，科创50涨超2%，算力硬件、算力租赁大反弹，恒指跌1%，京东大跌7%",
+  "link": "https://wallstreetcn.com/articles/3786152"
  }
 ]
