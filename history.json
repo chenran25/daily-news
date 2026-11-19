@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-11",
-  "title": "ChatGPT is getting verified AI ‘Business Agents’",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub"
- },
- {
-  "date": "2026-11-11",
-  "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-  "link": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
- },
- {
-  "date": "2026-11-11",
-  "title": "Anthropic has its own AI-powered office suite now",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now"
- },
- {
-  "date": "2026-11-11",
-  "title": "Google releases Gemini 4 Carbon with agent ‘swarm’ feature",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout"
- },
- {
-  "date": "2026-11-11",
-  "title": "Anthropic sets IPO price range of $70 to $78 per share to reach an implied valuation of $1.404 trillion",
-  "link": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/"
- },
- {
-  "date": "2026-11-11",
-  "title": "Microsoft’s DLSS competitor is out for the Xbox Ally X and works in handheld mode",
-  "link": "https://www.theverge.com/tech/1031446/microsoft-automatic-super-resolution-auto-sr-upscaling"
- },
- {
-  "date": "2026-11-11",
-  "title": "Oura is acquiring medical AI chatbot startup Counsel Health",
-  "link": "https://www.theverge.com/gadgets/1031284/oura-counsel-health-acquisition"
- },
- {
-  "date": "2026-11-11",
-  "title": "Sony cancels live-service shooter Fairgames",
-  "link": "https://www.theverge.com/games/1031242/sony-playstation-fairgames-canceled"
- },
- {
-  "date": "2026-11-11",
-  "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-  "link": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/"
- },
- {
-  "date": "2026-11-11",
-  "title": "AMD 宣布 EPYC 9006 SP7 处理器上市发货，支持 16 通道 DDR5 内存",
-  "link": "https://www.ithome.com/1/025/621.htm"
- },
- {
-  "date": "2026-11-11",
-  "title": "Bessent urges US, China to ‘de-risk, not decouple’ as Xie points to ‘red lines’",
-  "link": "https://www.scmp.com/news/us/article/3374011/bessent-urges-us-china-de-risk-not-decouple-xie-points-red-lines"
- },
- {
-  "date": "2026-11-11",
-  "title": "Deal vs deal? US, China trade calls to honour commitments before Xi-Trump summit",
-  "link": "https://www.scmp.com/news/us/diplomacy/article/3374008/deal-vs-deal-us-china-trade-calls-honour-commitments-trump-xi-summit"
- },
- {
-  "date": "2026-11-11",
-  "title": "China, Russia and US try to nail down AI nuclear agenda in time for Apec talks",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3374003/china-russia-and-us-try-nail-down-ai-nuclear-agenda-time-apec-talks"
- },
- {
-  "date": "2026-11-11",
-  "title": "七部门印发规定 进一步规范和加强工程技术人员继续教育工作",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-11/10730264.shtml"
- },
- {
-  "date": "2026-11-11",
-  "title": "两部门：到2030年人工智能深度融入自然资源管理全链条",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-11/10730252.shtml"
- },
- {
-  "date": "2026-11-11",
-  "title": "AI交易回暖，美股盘前存储、光通信普涨，CoreWeave暴涨17%，英伟达涨4%，油价反弹",
-  "link": "https://wallstreetcn.com/articles/3785732"
- },
- {
-  "date": "2026-11-11",
-  "title": "“过剩交易”卷土重来！摩根大通：美伊若达成协议，布油或跌至70美元中段",
-  "link": "https://wallstreetcn.com/articles/3785726"
- },
- {
-  "date": "2026-11-11",
-  "title": "White House vows to press ahead with tariffs despite midterm backlash over rising prices",
-  "link": "https://www.cnbc.com/2026/11/10/trump-tariffs-midterms-gary-cohn-inflation.html"
- },
- {
-  "date": "2026-11-11",
-  "title": "平头哥分拆上市值多少？大摩给出最高830亿美元估值",
-  "link": "https://wallstreetcn.com/articles/3785719"
- },
- {
-  "date": "2026-11-11",
-  "title": "US inflation higher than expected in October - here's what is happening with prices",
-  "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
- },
- {
   "date": "2026-11-12",
   "title": "United won’t let your AI agent book your flight",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents"
@@ -778,5 +678,100 @@
   "date": "2026-11-18",
   "title": "A股三大股指午后齐涨，科创50涨超2%，算力硬件、算力租赁大反弹，恒指跌1%，京东大跌7%",
   "link": "https://wallstreetcn.com/articles/3786152"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "The nation’s largest school districts consider ditching Google Search",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "SenseNova U1 Pro获Design Arena双榜中国第一、全球第六",
+  "link": "https://www.qbitai.com/2026/11/511179.html"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
+  "link": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Anthropic prices IPO at $83 a share, above projected range",
+  "link": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Nvidia isn’t selling any more AI chips to China",
+  "link": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "苹果手机能用安卓 App 了：App Store 上架安卓虚拟机，iPhone、iPad 都能装",
+  "link": "https://www.ithome.com/1/029/644.htm"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "消息称苹果重新评估 OLED 版 iMac：开发进度可能推迟，甚至直接砍掉",
+  "link": "https://www.ithome.com/1/029/640.htm"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Windows Server 2028 trades compatibility for out-of-the-box security",
+  "link": "https://arstechnica.com/gadgets/2026/11/windows-server-2028-public-preview-bets-on-a-security-first-approach/"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "摩尔线程 MDC 2026 海报暗藏玄机，暗示“庐山”显卡即将亮相",
+  "link": "https://www.ithome.com/1/029/638.htm"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "德国将网络威胁评估上调为“严峻至危急”：AI 智能体降低攻击门槛",
+  "link": "https://www.ithome.com/1/029/609.htm"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "【和合共生】习言道｜构建中美建设性战略稳定关系是前无古人的开创性事业",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-19/10734801.shtml"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "（深圳APEC）习近平就大国如何正确相处提出4点看法",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-19/10734794.shtml"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Why the Nvidia scandal is a national security issue",
+  "link": "https://www.npr.org/2026/11/18/nx-s1-6044275/why-the-nvidia-scandal-is-a-national-security-issue"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Democrats nominate Jeffries for speaker, prep investigations into Trump's orbit",
+  "link": "https://www.npr.org/2026/11/18/nx-s1-6043185/democrats-nominate-jeffries-for-speaker-prep-investigations-into-trumps-orbit"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Anthropic IPO raises over $81 billion in largest offering on record, topping SpaceX",
+  "link": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "阿里Q3净利润同比大增213%，云业务收入增长53%，AI投入推动资本开支增60%、负现金流扩大｜财报见闻",
+  "link": "https://wallstreetcn.com/articles/3786285"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "A股三大股指齐跌，科创50逆势涨近2%，华虹、中芯国际双双大涨，恒科指跌超2%，腾讯跌超6%",
+  "link": "https://wallstreetcn.com/articles/3786248"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "Data center electricity use could double by 2030, IEA says",
+  "link": "https://www.cnbc.com/2026/11/19/data-center-electricity-demand-iea.html"
+ },
+ {
+  "date": "2026-11-19",
+  "title": "2027“超级美元”？",
+  "link": "https://wallstreetcn.com/articles/3786270"
  }
 ]
