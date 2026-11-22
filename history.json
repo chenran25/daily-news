@@ -1,100 +1,5 @@
 [
  {
-  "date": "2026-11-14",
-  "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-  "link": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/"
- },
- {
-  "date": "2026-11-14",
-  "title": "黄仁勋辞职，英伟达33年首换帅，市值蒸发超3万亿",
-  "link": "https://www.qbitai.com/2026/11/509995.html"
- },
- {
-  "date": "2026-11-14",
-  "title": "AI agent startup LangChain hits $3B valuation",
-  "link": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/"
- },
- {
-  "date": "2026-11-14",
-  "title": "Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!",
-  "link": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/"
- },
- {
-  "date": "2026-11-14",
-  "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
-  "link": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/"
- },
- {
-  "date": "2026-11-14",
-  "title": "Microsoft says services fully restored after day-long global outage",
-  "link": "https://www.bbc.co.uk/news/articles/c6rrg51rkz09o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-14",
-  "title": "Amazon has a plan to index the world’s online shopping data",
-  "link": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search"
- },
- {
-  "date": "2026-11-14",
-  "title": "华为麒麟 9050 系列新马良 GPU、AI ISP 情报公开：实装二代硬件光追，首次实现 2 亿像素融合拍照",
-  "link": "https://www.ithome.com/1/027/181.htm"
- },
- {
-  "date": "2026-11-14",
-  "title": "消息称华硕 / 技嘉显卡工厂已执行最新成本价格调整政策：RTX5080 系列涨 1000 元、5060 涨 150 元",
-  "link": "https://www.ithome.com/1/027/178.htm"
- },
- {
-  "date": "2026-11-14",
-  "title": "珠宝品牌周生生遭黑客攻击：官网打不开、小程序用不了",
-  "link": "https://www.ithome.com/1/027/176.htm"
- },
- {
-  "date": "2026-11-14",
-  "title": "李强同泰国总理阿努廷共同出席中泰企业家座谈会",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-14/10732067.shtml"
- },
- {
-  "date": "2026-11-14",
-  "title": "第一观察｜推动构建亚太共同体的中国担当",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-14/10732015.shtml"
- },
- {
-  "date": "2026-11-14",
-  "title": "White House confirms US-China-Russia trilateral talks on Apec sidelines",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3374415/white-house-confirms-us-china-russia-trilateral-apec-sidelines"
- },
- {
-  "date": "2026-11-14",
-  "title": "Bessent blames US Commerce Department for not restricting Nvidia chip exports to China",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3374409/bessent-blames-us-commerce-department-not-restricting-nvidia-chip-exports-china"
- },
- {
-  "date": "2026-11-14",
-  "title": "“坏事全部撞在一起\"，美股却逆势反弹：华尔街上演“无票可卖”式逼空！",
-  "link": "https://wallstreetcn.com/articles/3785940"
- },
- {
-  "date": "2026-11-14",
-  "title": "高盛2027年全球股市展望：AI资本开支见顶，盈利增长“大减速”，云巨头成“防御性资产”",
-  "link": "https://wallstreetcn.com/articles/3785935"
- },
- {
-  "date": "2026-11-14",
-  "title": "老黄离职后，“大空头”加码做空科技股！警告AI热潮或陷入“牛市陷阱”",
-  "link": "https://wallstreetcn.com/articles/3785936"
- },
- {
-  "date": "2026-11-14",
-  "title": "Anthropic上市路演，CEO称“不在乎什么市场条件”，希望“少承诺、多兑现”",
-  "link": "https://wallstreetcn.com/articles/3785931"
- },
- {
-  "date": "2026-11-14",
-  "title": "Nvidia stock suffers longest weekly losing streak since 2012 as market value sinks by $1.7 trillion",
-  "link": "https://www.cnbc.com/2026/11/13/nvidia-stock-jensen-affair-ai.html"
- },
- {
   "date": "2026-11-15",
   "title": "The OpenAI board member who fired Sam Altman says we still can&#8217;t trust AI CEOs",
   "link": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview"
@@ -768,5 +673,95 @@
   "date": "2026-11-21",
   "title": "“抛售”带来“更多抛售”！高盛预测“未来一周美股将出现另一波大规模抛售”",
   "link": "https://wallstreetcn.com/articles/3786422"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
+  "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "The UN fails to agree on rules regulating ‘killer robots’",
+  "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "Can Anthropic afford to put safety first?",
+  "link": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准",
+  "link": "https://www.qbitai.com/2026/11/511841.html"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "飞利浦“27M1N5500Z4”27 英寸显示器发售：2K 240Hz，1199 元",
+  "link": "https://www.ithome.com/1/030/686.htm"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "The FBI and USDA were reportedly hacked",
+  "link": "https://www.theverge.com/tech/1039543/fbi-usda-hacked"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "洛图科技：2026 年第三季度中国智能眼镜市场均价 1542 元，同比下降 16.2%",
+  "link": "https://www.ithome.com/1/030/683.htm"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
+  "link": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "V社更新 Steam Machine 预订 / 供货情况，暗示该机未来将涨价",
+  "link": "https://www.ithome.com/1/030/652.htm"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "Trump orders federal contractors to check with White House before responding to Congress",
+  "link": "https://www.npr.org/2026/11/21/g-s1-154966/trump-contractors-congress"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "Beijing vows to defend interests as US bars Chinese telecoms from accessing phone numbers",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3375364/beijing-vows-defend-interests-us-bars-chinese-telecoms-accessing-phone-numbers"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "中国石油天然气集团有限公司副总经理谢军被查",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-22/10736022.shtml"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "全国政协召开双周协商座谈会 围绕构建以先进制造业为骨干的现代化产业体系协商议政 王沪宁主持",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-22/10735953.shtml"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "为何与科技股同跌？黄金成了流动性危机的“提款机”",
+  "link": "https://wallstreetcn.com/articles/3786449"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "“别抱侥幸心理了，科技股投资者”！摩根大通劝退科技股：“还有很多人没卖”",
+  "link": "https://wallstreetcn.com/articles/3786447"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "阻止美联储加息的最快方式：美股“以死相逼”",
+  "link": "https://wallstreetcn.com/articles/3786446"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "上市第二天就“差点破发”！Anthropic的“豪华投行承销团”面临压力",
+  "link": "https://wallstreetcn.com/articles/3786442"
+ },
+ {
+  "date": "2026-11-22",
+  "title": "多家美国银行更新网银协议，AI智能体越权交易或由客户担责",
+  "link": "https://wallstreetcn.com/articles/3786440"
  }
 ]
