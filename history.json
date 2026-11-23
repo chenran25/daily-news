@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-15",
-  "title": "The OpenAI board member who fired Sam Altman says we still can&#8217;t trust AI CEOs",
-  "link": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview"
- },
- {
-  "date": "2026-11-15",
-  "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-  "link": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/"
- },
- {
-  "date": "2026-11-15",
-  "title": "「史上最严」湿实验预测基准发布！推理拉满、算力翻5倍也白搭",
-  "link": "https://www.qbitai.com/2026/11/510232.html"
- },
- {
-  "date": "2026-11-15",
-  "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
-  "link": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/"
- },
- {
-  "date": "2026-11-15",
-  "title": "绿电进Token出！联想重新定义词元工厂",
-  "link": "https://www.qbitai.com/2026/11/510094.html"
- },
- {
-  "date": "2026-11-15",
-  "title": "Italy fines Meta €805m over accessing users' photos",
-  "link": "https://www.bbc.co.uk/news/articles/cwn83gxemk35o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-15",
-  "title": "消息称飞利浦显示器工厂价格本月迎来上涨：部分电竞机型成本涨价 30-50 元不等",
-  "link": "https://www.ithome.com/1/027/413.htm"
- },
- {
-  "date": "2026-11-15",
-  "title": "遭受网络攻击后，世嘉日服 11 款街机游戏陆续恢复线上功能",
-  "link": "https://www.ithome.com/1/027/410.htm"
- },
- {
-  "date": "2026-11-15",
-  "title": "索尼新专利：PlayStation 手柄或支持手机一碰传输，付款、登录更方便",
-  "link": "https://www.ithome.com/1/027/407.htm"
- },
- {
-  "date": "2026-11-15",
-  "title": "社交 VR 平台 Somnium Space 宣布即将重返 Steam，预计相应版本将全面清除加密货币内容",
-  "link": "https://www.ithome.com/1/027/405.htm"
- },
- {
-  "date": "2026-11-15",
-  "title": "中共中央印发《中国共产党地方委员会工作条例》",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-15/10732406.shtml"
- },
- {
-  "date": "2026-11-15",
-  "title": "China calls for AI cooperation with the US ahead of Shenzhen Apec summit",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3374484/china-calls-ai-cooperation-us-ahead-shenzhen-apec-summit"
- },
- {
-  "date": "2026-11-15",
-  "title": "Judge temporarily blocks Trump from moving ahead on Washington public golf course redevelopment",
-  "link": "https://www.npr.org/2026/11/14/nx-s1-6041152/judge-trump-golf-course-blocks"
- },
- {
-  "date": "2026-11-15",
-  "title": "Trump faces bipartisan backlash over plan to sell public lands to states and tribes",
-  "link": "https://www.npr.org/2026/11/14/nx-s1-6039155/trump-faces-bipartisan-backlash-over-plan-to-sell-public-lands-to-states-and-tribes"
- },
- {
-  "date": "2026-11-15",
-  "title": "（深圳APEC）12位APEC经济体领导人将出席APEC工商领导人峰会",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-15/10732330.shtml"
- },
- {
-  "date": "2026-11-15",
-  "title": "存储正在分化，美银：DRAM依然坚挺，NAND已悄然走弱",
-  "link": "https://wallstreetcn.com/articles/3785963"
- },
- {
-  "date": "2026-11-15",
-  "title": "AI资本开支见顶=美元见顶？高盛2027展望：美元即将迎来“最后一涨”",
-  "link": "https://wallstreetcn.com/articles/3785958"
- },
- {
-  "date": "2026-11-15",
-  "title": "本周市场的“意外”：美债收益率与科技股债同涨",
-  "link": "https://wallstreetcn.com/articles/3785953"
- },
- {
-  "date": "2026-11-15",
-  "title": "芯片股刚刚创下4月以来最大单周涨幅，对冲基金却又“逢高减持”",
-  "link": "https://wallstreetcn.com/articles/3785954"
- },
- {
-  "date": "2026-11-15",
-  "title": "Berkshire breaks out to record high with fourth-quarter rally reaching 19%",
-  "link": "https://www.cnbc.com/2026/11/14/berkshire-breaks-out-to-record-high-with-fourth-quarter-rally-reaching-19percent.html"
- },
- {
   "date": "2026-11-16",
   "title": "Apple’s new study looks to improve the effectiveness of AI health tools",
   "link": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools"
@@ -763,5 +663,95 @@
   "date": "2026-11-22",
   "title": "多家美国银行更新网银协议，AI智能体越权交易或由客户担责",
   "link": "https://wallstreetcn.com/articles/3786440"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
+  "link": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "Binding of Isaac developer removes AI music from Repentance Plus",
+  "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "Why data centers are at the center of the Big Tech backlash",
+  "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "The vibe-coding revolution is coming to all the gadgets",
+  "link": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "联想推出来酷外骨骼机器人行者 ONE 穿戴式助行设备，6999 元",
+  "link": "https://www.ithome.com/1/031/160.htm"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "动视新专利：AI 学习玩家聊天内容，生成个性化 NPC 台词",
+  "link": "https://www.ithome.com/1/031/090.htm"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "Protesters storm Meta offices in India",
+  "link": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "李健官宣荣耀阔折叠手机计划 2027 年 3 月亮相，透露“完全没有什么折痕”",
+  "link": "https://www.ithome.com/1/031/085.htm"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "消息称 SK 海力士计划优先批量采购 Besi 混合键合设备，服务未来 HBM 内存生产需求",
+  "link": "https://www.ithome.com/1/031/040.htm"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "王毅：中欧应跳出所谓“贸易不平衡”叙事陷阱",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-23/10736589.shtml"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "Politics chat: Lawmakers step up with only weeks to Democrats' control of Congress",
+  "link": "https://www.npr.org/2026/11/22/nx-s1-6045787/politics-chat-lawmakers-step-up-with-only-weeks-to-democrats-control-of-congress"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "国务院台办与中国进出口银行签署“十五五”时期促进两岸融合发展金融合作协议",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-23/10736548.shtml"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "US seeks answers on Nvidia’s sale of chips to China, Bessent says",
+  "link": "https://www.scmp.com/news/world/united-states-canada/article/3375404/us-seeks-answers-nvidias-sale-chips-china-bessent-says"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "12月加息或成衰退导火索？对冲大佬阿克曼呼吁美联储将2%通胀红线上移至3%",
+  "link": "https://wallstreetcn.com/articles/3786522"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "欧元区综合PMI初值连续五个月扩张，德国升至55创四年半新高，德法分化创六年之最",
+  "link": "https://wallstreetcn.com/articles/3786521"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "Treasury yields jump as stock futures rebound, investors await New York Fed President Williams speech",
+  "link": "https://www.cnbc.com/2026/11/23/treasury-yields-bonds-fed.html"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "AI交易抛售压力缓解，美股盘前科技股集体反弹，英伟达涨近10%，现货黄金涨超2%",
+  "link": "https://wallstreetcn.com/articles/3786472"
+ },
+ {
+  "date": "2026-11-23",
+  "title": "高盛大幅下修2028年存储价格目标：供需趋于平衡，DRAM、NAND、HBM或齐跌两成",
+  "link": "https://wallstreetcn.com/articles/3786500"
  }
 ]
