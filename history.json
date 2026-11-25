@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-17",
-  "title": "California state AG sues OpenAI over rogue agent incidents",
-  "link": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/"
- },
- {
-  "date": "2026-11-17",
-  "title": "US data centers now burn more electricity than a midsized country",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard"
- },
- {
-  "date": "2026-11-17",
-  "title": "OpenAI will embed safety researchers to investigate AI subversion",
-  "link": "https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/"
- },
- {
-  "date": "2026-11-17",
-  "title": "OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM",
-  "link": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/"
- },
- {
-  "date": "2026-11-17",
-  "title": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
-  "link": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
- },
- {
-  "date": "2026-11-17",
-  "title": "Hacker behind 2022 GTA VI leaks pleads guilty",
-  "link": "https://www.theverge.com/games/1035087/gta-vi-leaks-2022-hacker-pleads-guilty-arion-kurtaj"
- },
- {
-  "date": "2026-11-17",
-  "title": "US government confirms investigation into tech firm Megaspeed",
-  "link": "https://www.bbc.co.uk/news/articles/cmn504nq5033o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-17",
-  "title": "Three small failures combined to take down Microsoft 365",
-  "link": "https://arstechnica.com/gadgets/2026/11/microsoft-details-how-three-problems-combined-for-a-global-outage/"
- },
- {
-  "date": "2026-11-17",
-  "title": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
-  "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/"
- },
- {
-  "date": "2026-11-17",
-  "title": "达信：有迹象表明，黑客正利用 AI 工具和智能体寻找安全漏洞",
-  "link": "https://www.ithome.com/1/028/489.htm"
- },
- {
-  "date": "2026-11-17",
-  "title": "China and Canada agree on fresh tariff relief as Xi and Carney continue thaw",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3374769/china-and-canada-agree-fresh-tariff-reliefs-thaw-continues-xi-carney-meeting"
- },
- {
-  "date": "2026-11-17",
-  "title": "Xi-Trump-Putin meeting’s symbolism to far outweigh concrete results",
-  "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3374731/xi-trump-putin-meetings-symbolism-far-outweigh-concrete-results"
- },
- {
-  "date": "2026-11-17",
-  "title": "US prosecutors make final case against Huawei in theft, fraud trial",
-  "link": "https://www.scmp.com/news/us/diplomacy/article/3374662/us-prosecutors-make-final-case-against-huawei-theft-fraud-trial"
- },
- {
-  "date": "2026-11-17",
-  "title": "Regulating AI will being a top priority for congressional Democrats in the new year",
-  "link": "https://www.npr.org/2026/11/16/nx-s1-6037801/regulating-ai-will-being-a-top-priority-for-congressional-democrats-in-the-new-year"
- },
- {
-  "date": "2026-11-17",
-  "title": "国家知识产权局印发《地理标志保护和运用“十五五”规划》",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-17/10733346.shtml"
- },
- {
-  "date": "2026-11-17",
-  "title": "英伟达财报临近，美股期货盘前延续跌势，纳指期货跌近0.5%，油价小幅上涨",
-  "link": "https://wallstreetcn.com/articles/3786084"
- },
- {
-  "date": "2026-11-17",
-  "title": "东吴证券并购东海证券过会：江苏券业\"合纵\"迈出第一步",
-  "link": "https://wallstreetcn.com/articles/3786103"
- },
- {
-  "date": "2026-11-17",
-  "title": "英伟达董事会不考虑恢复黄仁勋的CEO职位",
-  "link": "https://www.ftchinese.com/story/001111390"
- },
- {
-  "date": "2026-11-17",
-  "title": "Deutsche Bank shares sink as whistleblowers reveal Epstein payments, Trump tax leak, Russia bets",
-  "link": "https://www.cnbc.com/2026/11/17/deutsche-bank-leak-epstein-trump.html"
- },
- {
-  "date": "2026-11-17",
-  "title": "京东三季度净营收3096亿元，归母净利润同比大增44%，新业务大幅减亏，自由现金流扩大至负239亿元 | 财报见闻",
-  "link": "https://wallstreetcn.com/articles/3786098"
- },
- {
   "date": "2026-11-18",
   "title": "Satya Nadella says he’s AGI-pilled now",
   "link": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now"
@@ -753,5 +653,90 @@
   "date": "2026-11-24",
   "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
   "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Even the best AI agents struggle with everyday life",
+  "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "The New York Times warns photographers not to update Photoshop over AI features",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
+  "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
+  "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
+  "link": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Microsoft declares ‘Code Red’ after huge Outlook outage",
+  "link": "https://www.theverge.com/news/1042025/microsoft-code-red-outlook-outage"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "US financial crimes bureau discloses ‘cybersecurity incident’",
+  "link": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Huawei found guilty of stealing trade secrets",
+  "link": "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
+  "link": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "微软将 OneDrive 与 SharePoint 的备份和恢复时长提升至 10 年",
+  "link": "https://www.ithome.com/1/032/460.htm"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "China promises to help Thailand and Myanmar fight Mekong basin pollution",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3375773/china-promises-help-thailand-and-myanmar-fight-mekong-basin-pollution"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "US-China trade war stuck in limbo as Trump nears new tariffs",
+  "link": "https://www.scmp.com/plus/economy/china-economy/article/3375755/us-china-trade-war-stuck-limbo-trump-nears-new-tariffs"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "EU’s quantum sovereignty push shuts out China but welcomes US firms",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3375733/eus-quantum-sovereignty-push-shuts-out-china-welcomes-us-firms"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "河北立法促进工业产品质量提升",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-25/10737670.shtml"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "华尔街最乐观之一！德银：盈利增长叠加经济复苏，标普500明年底有望冲上9000点",
+  "link": "https://wallstreetcn.com/articles/3786688"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "次贷危机的味道？甲骨文CDS利差已超越2008年的贝尔斯登，AI数据中心股权被抹去近半",
+  "link": "https://wallstreetcn.com/articles/3786678"
+ },
+ {
+  "date": "2026-11-25",
+  "title": "今晚，美联储12月决议前最后一份重磅通胀报告出炉！",
+  "link": "https://wallstreetcn.com/articles/3786680"
  }
 ]
