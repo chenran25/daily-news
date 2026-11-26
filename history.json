@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-18",
-  "title": "Satya Nadella says he’s AGI-pilled now",
-  "link": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now"
- },
- {
-  "date": "2026-11-18",
-  "title": "Nvidia is abandoning China after Jensen Huang’s ouster",
-  "link": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/"
- },
- {
-  "date": "2026-11-18",
-  "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
-  "link": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/"
- },
- {
-  "date": "2026-11-18",
-  "title": "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
-  "link": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free"
- },
- {
-  "date": "2026-11-18",
-  "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-  "link": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/"
- },
- {
-  "date": "2026-11-18",
-  "title": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
-  "link": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/"
- },
- {
-  "date": "2026-11-18",
-  "title": "British hacker who stole $11m through text message scheme jailed for six years in US",
-  "link": "https://www.bbc.co.uk/news/articles/cm87987w1qz5o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-18",
-  "title": "San Diego dumps both Flock cameras and smart streetlights",
-  "link": "https://arstechnica.com/tech-policy/2026/11/san-diego-dumps-both-flock-cameras-and-smart-streetlights/"
- },
- {
-  "date": "2026-11-18",
-  "title": "Security flaw found in Java, world's third-largest programming language",
-  "link": "https://www.bbc.co.uk/news/articles/cke89jevqm1vo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-18",
-  "title": "Hundreds of websites deliver potent malware cocktail to unsuspecting visitors",
-  "link": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/"
- },
- {
-  "date": "2026-11-18",
-  "title": "US panel proposes tougher AI chip export rules ahead of Xi-Trump talks",
-  "link": "https://www.scmp.com/news/us/article/3374802/us-panel-proposes-tougher-ai-chip-export-rules-ahead-trump-xi-talks"
- },
- {
-  "date": "2026-11-18",
-  "title": "（深圳APEC）习近平迎接美国总统特朗普",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-18/10734236.shtml"
- },
- {
-  "date": "2026-11-18",
-  "title": "She retired early to care for family. New work rules for food aid disrupted that",
-  "link": "https://www.npr.org/2026/11/18/nx-s1-5954231/snap-work-rules-retirees"
- },
- {
-  "date": "2026-11-18",
-  "title": "Xi touts China AI amid Shenzhen’s tech showcase",
-  "link": "https://www.scmp.com/plus/news/china/diplomacy/article/3374891/xi-touts-china-ai-amid-shenzhens-tech-showcase"
- },
- {
-  "date": "2026-11-18",
-  "title": "Xi and Putin say they will seek fairer global order, ahead of trilateral meeting with Trump",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3374840/xi-and-putin-say-they-will-maintain-stable-ties-seek-more-fair-multipolar-world-order"
- },
- {
-  "date": "2026-11-18",
-  "title": "腾讯Q3营收同比增8%，资本开支814.3亿元大超预期，WorkBuddy日活破千万，自由现金流延续负值｜财报见闻",
-  "link": "https://wallstreetcn.com/articles/3786186"
- },
- {
-  "date": "2026-11-18",
-  "title": "Energy bills forecast to go up by £443 a year from January as UK inflation rises again",
-  "link": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-18",
-  "title": "英伟达炸裂业绩也没能打消疑虑！大空头Burry盯上延期发布的10-Q报告",
-  "link": "https://wallstreetcn.com/articles/3786198"
- },
- {
-  "date": "2026-11-18",
-  "title": "The S&P 500 just broke a crucial support level. Here’s what history shows may happen now.",
-  "link": "https://www.marketwatch.com/story/the-s-p-500-just-broke-a-crucial-support-level-heres-what-history-shows-may-happen-now-776f6da2?mod=mw_rss_topstories"
- },
- {
-  "date": "2026-11-18",
-  "title": "A股三大股指午后齐涨，科创50涨超2%，算力硬件、算力租赁大反弹，恒指跌1%，京东大跌7%",
-  "link": "https://wallstreetcn.com/articles/3786152"
- },
- {
   "date": "2026-11-19",
   "title": "The nation’s largest school districts consider ditching Google Search",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google"
@@ -738,5 +638,100 @@
   "date": "2026-11-25",
   "title": "今晚，美联储12月决议前最后一份重磅通胀报告出炉！",
   "link": "https://wallstreetcn.com/articles/3786680"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+  "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+  "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+  "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
+  "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+  "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "X is finally getting its first parental controls",
+  "link": "https://www.theverge.com/news/1043078/x-parental-controls-features"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+  "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "Amazon loses its latest attempt to get out of handling more recall notices",
+  "link": "https://www.theverge.com/tech/1042870/amazon-recall-order-cpsc"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
+  "link": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "1Password breach leaked customer names and emails, but not passwords",
+  "link": "https://www.theverge.com/tech/1042409/1password-data-breach-leak"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "China and Netherlands send ‘positive signal’ over global controls on military AI",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3375936/china-and-netherlands-send-positive-signal-over-global-controls-military-ai"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
+  "link": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "成都新规获批：不得向未成年人提供虚拟亲密关系服务",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-26/10738314.shtml"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "US trading partners’ patience wears thin as Trump slaps on new tariffs",
+  "link": "https://www.scmp.com/news/us/economy-trade-business/article/3375819/us-trading-partners-patience-wears-thin-trump-slaps-new-tariffs"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "US federal court blocks new Trump birthright citizenship executive order",
+  "link": "https://www.scmp.com/news/us/politics/article/3375818/us-federal-court-blocks-new-trump-birthright-citizenship-executive-order"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "美联储为何变得如此鹰派？野村：或希望避免重蹈2022年落后曲线的覆辙",
+  "link": "https://wallstreetcn.com/articles/3786777"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "英国央行下调银行资本要求30个基点，同时警告：过度放松将危及金融稳定",
+  "link": "https://wallstreetcn.com/articles/3786776"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
+  "link": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html"
+ },
+ {
+  "date": "2026-11-26",
+  "title": "存储芯片短缺冲击美国年末购物季：苹果、微软集体涨价，消费者为AI热潮买单",
+  "link": "https://wallstreetcn.com/articles/3786766"
  }
 ]
