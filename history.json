@@ -1,100 +1,5 @@
 [
  {
-  "date": "2026-11-20",
-  "title": "Apple is hiring engineers to build its own AI agent",
-  "link": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing"
- },
- {
-  "date": "2026-11-20",
-  "title": "Gemini on Mac can now use your computer",
-  "link": "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use"
- },
- {
-  "date": "2026-11-20",
-  "title": "Anthropic starts trading on Wall Street",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq"
- },
- {
-  "date": "2026-11-20",
-  "title": "ChatGPT can transcribe as you speak now with Live Dictation",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1037634/openai-chatgpt-live-dictation"
- },
- {
-  "date": "2026-11-20",
-  "title": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-  "link": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/"
- },
- {
-  "date": "2026-11-20",
-  "title": "White House removes cyber-security chief after series of tech outages",
-  "link": "https://www.bbc.co.uk/news/articles/cwz0k3nn5p5mo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-20",
-  "title": "Tens of thousands of UK fridges secured from hackers in secret nationwide operation",
-  "link": "https://www.bbc.co.uk/news/articles/c6eq49zyx7p4o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-20",
-  "title": "Dutch watchdog tells people not to buy AI smart glasses",
-  "link": "https://www.bbc.co.uk/news/articles/ckq6eyrzrzy5o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-20",
-  "title": "Google will launch Android app verification requirement globally in January 2027",
-  "link": "https://arstechnica.com/gadgets/2026/11/google-will-launch-android-app-verification-requirement-globally-in-january-2027/"
- },
- {
-  "date": "2026-11-20",
-  "title": "我国首个自主指令集综合开源社区，开放原子龙架构社区正式成立",
-  "link": "https://www.ithome.com/1/030/139.htm"
- },
- {
-  "date": "2026-11-20",
-  "title": "中美两军举行海上军事安全磋商机制工作小组会议和年度会晤",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-20/10735375.shtml"
- },
- {
-  "date": "2026-11-20",
-  "title": "Xi tells Southeast Asian leaders deeper AI cooperation is needed",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3375196/xi-urges-china-singapore-innovation-partnership-talks-pm-lawrence-wong"
- },
- {
-  "date": "2026-11-20",
-  "title": "‘They should be subsidizing the ratepayers’: NC governor says data center subsidies should be rolled back",
-  "link": "https://www.politico.com/news/2026/11/19/josh-stein-north-carolina-data-centers-01176128"
- },
- {
-  "date": "2026-11-20",
-  "title": "US Congress releases list of Chinese firms seeking Nvidia chips",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3375135/us-congress-releases-list-chinese-firms-seeking-nvidia-chips"
- },
- {
-  "date": "2026-11-20",
-  "title": "黄仁勋离职后，英伟达面临新的威胁：失去最优秀的工程师",
-  "link": "https://wallstreetcn.com/articles/3786357"
- },
- {
-  "date": "2026-11-20",
-  "title": "SpaceX完成320亿美元AI芯片债券发行，收益率最高超过8%",
-  "link": "https://wallstreetcn.com/articles/3786362"
- },
- {
-  "date": "2026-11-20",
-  "title": "Senate passes BAAJA permitting reform bill backed by AI, energy sectors",
-  "link": "https://www.cnbc.com/2026/11/20/baaja-bill-senate-passes-permitting-reform.html"
- },
- {
-  "date": "2026-11-20",
-  "title": "黑色星期五！全球股市创三年最长连跌，Anthropic上市次日盘前大跌6%，黄金跌破3600，美债上涨、油价下跌",
-  "link": "https://wallstreetcn.com/articles/3786330"
- },
- {
-  "date": "2026-11-20",
-  "title": "AMD dives on short seller report of alleged China exposure",
-  "link": "https://www.cnbc.com/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html"
- },
- {
   "date": "2026-11-21",
   "title": "The most misunderstood graph in AI just got a major update",
   "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/"
@@ -733,5 +638,95 @@
   "date": "2026-11-27",
   "title": "AI交易回暖，纳指100期货盘前涨2.5%，科技股集体大涨，闪迪暴涨10%，金银大涨，美债价格回落",
   "link": "https://wallstreetcn.com/articles/3786838"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+  "link": "https://www.qbitai.com/2026/11/513428.html"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+  "link": "https://www.qbitai.com/2026/11/513352.html"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+  "link": "https://www.qbitai.com/2026/11/513346.html"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+  "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "Pensions and benefits services still down after 'cyber incident'",
+  "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "首个开源鸿蒙社区打造的具身智能操作系统 RoboOH 2.0 正式发布",
+  "link": "https://www.ithome.com/1/033/980.htm"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起",
+  "link": "https://www.ithome.com/1/033/979.htm"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "美国多个学区禁用谷歌 AI 功能，并考虑彻底弃用谷歌产品",
+  "link": "https://www.ithome.com/1/033/977.htm"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "New wave of Democratic attorneys general may reshape the justice system",
+  "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "With Abbott out, what does the future look like for data centers in Texas?",
+  "link": "https://www.npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "广电总局通报网络视听节目不良传播行为治理典型案例",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-28/10739257.shtml"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "Australia quietly revives Antarctic logistics pact with China as ties steady",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3376076/australia-quietly-revives-antarctic-logistics-pact-china-ties-steady"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "China and India hold fresh border talks as both boost military readiness before winter",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3376066/china-and-india-hold-fresh-border-talks-both-boost-military-readiness-winter"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "伊朗反复袭船，美国武力拦截！霍尔木兹海峡遭美伊双向封锁，战前通航水平恐难恢复",
+  "link": "https://wallstreetcn.com/articles/3786912"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "40%！美国家庭股票敞口创历史新高，AI暴跌之际仍在疯狂买入",
+  "link": "https://wallstreetcn.com/articles/3786910"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
+  "link": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "摩根大通驳斥“半导体周期见顶论”：四大指标均未发出预警 ，市场悲观过头了！",
+  "link": "https://wallstreetcn.com/articles/3786896"
+ },
+ {
+  "date": "2026-11-28",
+  "title": "标普下调法国评级展望至负面：经济衰退、赤字高企、政局动荡三座大山压顶",
+  "link": "https://wallstreetcn.com/articles/3786903"
  }
 ]
