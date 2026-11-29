@@ -1,100 +1,5 @@
 [
  {
-  "date": "2026-11-21",
-  "title": "The most misunderstood graph in AI just got a major update",
-  "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/"
- },
- {
-  "date": "2026-11-21",
-  "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem"
- },
- {
-  "date": "2026-11-21",
-  "title": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
-  "link": "https://www.qbitai.com/2026/11/511570.html"
- },
- {
-  "date": "2026-11-21",
-  "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app"
- },
- {
-  "date": "2026-11-21",
-  "title": "美国AI音乐巨头进军视频生成，底层模型来自中国MiniMax",
-  "link": "https://www.qbitai.com/2026/11/511722.html"
- },
- {
-  "date": "2026-11-21",
-  "title": "Rockstar says GTA VI made $3.79 billion in its first day",
-  "link": "https://www.theverge.com/games/1036279/gta-vi-sales"
- },
- {
-  "date": "2026-11-21",
-  "title": "国产 120kV 冷冻透射电子显微镜发布，关键核心部件全部实现自主研制",
-  "link": "https://www.ithome.com/1/030/453.htm"
- },
- {
-  "date": "2026-11-21",
-  "title": "Google rolls out new search homepage with AI chat history and no search button",
-  "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/"
- },
- {
-  "date": "2026-11-21",
-  "title": "Google says it’s going to shut off Google Assistant on smart speakers next year",
-  "link": "https://www.theverge.com/tech/1038834/google-assistant-smart-speakers-nest-app-killed-shut-down"
- },
- {
-  "date": "2026-11-21",
-  "title": "被指“平台成瘾性设计”损害儿童健康：YouTube 拟支付 30 亿美元和解美国多个学区诉讼",
-  "link": "https://www.ithome.com/1/030/416.htm"
- },
- {
-  "date": "2026-11-21",
-  "title": "Xi, Trump agree military AI decisions must involve humans, Bessent says",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3375321/xi-trump-agree-military-ai-decisions-must-involve-humans-bessent-says"
- },
- {
-  "date": "2026-11-21",
-  "title": "Trump replaces US cyber chief after outages hit flights, banks and NSA",
-  "link": "https://www.scmp.com/news/us/politics/article/3375298/trump-replaces-us-cyber-chief-after-outages-hit-flights-banks-and-nsa"
- },
- {
-  "date": "2026-11-21",
-  "title": "Senate passes bipartisan energy bill amid environmental concerns",
-  "link": "https://www.npr.org/2026/11/20/g-s1-154579/senate-bipartisan-energy-bill"
- },
- {
-  "date": "2026-11-21",
-  "title": "岛内舆论高度关注特朗普不支持“台独”表态",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-21/10735733.shtml"
- },
- {
-  "date": "2026-11-21",
-  "title": "特朗普想要“1月初之前”结束俄乌战争",
-  "link": "https://wallstreetcn.com/articles/3786435"
- },
- {
-  "date": "2026-11-21",
-  "title": "Dow, S&P 500 enter correction as Nasdaq suffers worst week since 2020",
-  "link": "https://www.marketwatch.com/story/dow-s-p-500-enter-correction-as-nasdaq-suffers-worst-week-since-2020-bd74dadf?mod=mw_rss_topstories"
- },
- {
-  "date": "2026-11-21",
-  "title": "Trump threatens ban on US firms building AI data centres overseas",
-  "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-21",
-  "title": "2.3万亿美元“灰飞烟灭”！美国芯片股上一次跌这么惨，还是2001年，英伟达已经“跌掉一个亚马逊”",
-  "link": "https://wallstreetcn.com/articles/3786423"
- },
- {
-  "date": "2026-11-21",
-  "title": "“抛售”带来“更多抛售”！高盛预测“未来一周美股将出现另一波大规模抛售”",
-  "link": "https://wallstreetcn.com/articles/3786422"
- },
- {
   "date": "2026-11-22",
   "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
   "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/"
@@ -728,5 +633,105 @@
   "date": "2026-11-28",
   "title": "标普下调法国评级展望至负面：经济衰退、赤字高企、政局动荡三座大山压顶",
   "link": "https://wallstreetcn.com/articles/3786903"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+  "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+  "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+  "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+  "link": "https://www.qbitai.com/2026/11/513642.html"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+  "link": "https://www.qbitai.com/2026/11/513535.html"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+  "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
+  "link": "https://www.ithome.com/1/034/198.htm"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "NixOS 26.11 系统发布：搭载 GNOME 51、KDE Plasma 6.8",
+  "link": "https://www.ithome.com/1/034/197.htm"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单",
+  "link": "https://www.ithome.com/1/034/195.htm"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+  "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739699.shtml"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Chinese and Japanese think tanks resume talks after row over Takaichi remarks",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3376184/chinese-and-japanese-think-tanks-resume-talks-after-row-over-takaichi-remarks"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
+  "link": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
+  "link": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "中原首个“量超智融合计算系统”上线",
+  "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739632.shtml"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "野村下调英伟达Rubin今年出货预期19%，SpaceX撑起明年增长",
+  "link": "https://wallstreetcn.com/articles/3786932"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "通胀压力快速消退，分析警告：美联储12月若加息，就是把顽固伪装成信誉！",
+  "link": "https://wallstreetcn.com/articles/3786931"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录",
+  "link": "https://wallstreetcn.com/articles/3786929"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "高盛交易员：市场等着“沃什救市”",
+  "link": "https://wallstreetcn.com/articles/3786926"
+ },
+ {
+  "date": "2026-11-29",
+  "title": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
+  "link": "https://wallstreetcn.com/articles/3786925"
  }
 ]
