@@ -1,95 +1,5 @@
 [
  {
-  "date": "2026-11-23",
-  "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-  "link": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/"
- },
- {
-  "date": "2026-11-23",
-  "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-  "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music"
- },
- {
-  "date": "2026-11-23",
-  "title": "Why data centers are at the center of the Big Tech backlash",
-  "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/"
- },
- {
-  "date": "2026-11-23",
-  "title": "The vibe-coding revolution is coming to all the gadgets",
-  "link": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera"
- },
- {
-  "date": "2026-11-23",
-  "title": "联想推出来酷外骨骼机器人行者 ONE 穿戴式助行设备，6999 元",
-  "link": "https://www.ithome.com/1/031/160.htm"
- },
- {
-  "date": "2026-11-23",
-  "title": "动视新专利：AI 学习玩家聊天内容，生成个性化 NPC 台词",
-  "link": "https://www.ithome.com/1/031/090.htm"
- },
- {
-  "date": "2026-11-23",
-  "title": "Protesters storm Meta offices in India",
-  "link": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india"
- },
- {
-  "date": "2026-11-23",
-  "title": "李健官宣荣耀阔折叠手机计划 2027 年 3 月亮相，透露“完全没有什么折痕”",
-  "link": "https://www.ithome.com/1/031/085.htm"
- },
- {
-  "date": "2026-11-23",
-  "title": "消息称 SK 海力士计划优先批量采购 Besi 混合键合设备，服务未来 HBM 内存生产需求",
-  "link": "https://www.ithome.com/1/031/040.htm"
- },
- {
-  "date": "2026-11-23",
-  "title": "王毅：中欧应跳出所谓“贸易不平衡”叙事陷阱",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-23/10736589.shtml"
- },
- {
-  "date": "2026-11-23",
-  "title": "Politics chat: Lawmakers step up with only weeks to Democrats' control of Congress",
-  "link": "https://www.npr.org/2026/11/22/nx-s1-6045787/politics-chat-lawmakers-step-up-with-only-weeks-to-democrats-control-of-congress"
- },
- {
-  "date": "2026-11-23",
-  "title": "国务院台办与中国进出口银行签署“十五五”时期促进两岸融合发展金融合作协议",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-23/10736548.shtml"
- },
- {
-  "date": "2026-11-23",
-  "title": "US seeks answers on Nvidia’s sale of chips to China, Bessent says",
-  "link": "https://www.scmp.com/news/world/united-states-canada/article/3375404/us-seeks-answers-nvidias-sale-chips-china-bessent-says"
- },
- {
-  "date": "2026-11-23",
-  "title": "12月加息或成衰退导火索？对冲大佬阿克曼呼吁美联储将2%通胀红线上移至3%",
-  "link": "https://wallstreetcn.com/articles/3786522"
- },
- {
-  "date": "2026-11-23",
-  "title": "欧元区综合PMI初值连续五个月扩张，德国升至55创四年半新高，德法分化创六年之最",
-  "link": "https://wallstreetcn.com/articles/3786521"
- },
- {
-  "date": "2026-11-23",
-  "title": "Treasury yields jump as stock futures rebound, investors await New York Fed President Williams speech",
-  "link": "https://www.cnbc.com/2026/11/23/treasury-yields-bonds-fed.html"
- },
- {
-  "date": "2026-11-23",
-  "title": "AI交易抛售压力缓解，美股盘前科技股集体反弹，英伟达涨近10%，现货黄金涨超2%",
-  "link": "https://wallstreetcn.com/articles/3786472"
- },
- {
-  "date": "2026-11-23",
-  "title": "高盛大幅下修2028年存储价格目标：供需趋于平衡，DRAM、NAND、HBM或齐跌两成",
-  "link": "https://wallstreetcn.com/articles/3786500"
- },
- {
   "date": "2026-11-24",
   "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
   "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
@@ -743,5 +653,105 @@
   "date": "2026-11-30",
   "title": "非银同业活期利率下调在即，15个基点降幅或再催热存单？",
   "link": "https://wallstreetcn.com/articles/3786990"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+  "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+  "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Anthropic says its AI hasn’t broken current encryption standards",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+  "link": "https://www.qbitai.com/2026/12/514193.html"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+  "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Canada warns some public websites may go offline after AI cyber threats",
+  "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞",
+  "link": "https://www.ithome.com/1/035/373.htm"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
+  "link": "https://www.ithome.com/1/035/372.htm"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
+  "link": "https://www.ithome.com/1/035/371.htm"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "China’s new export rules may block US access to robotics hardware",
+  "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "广电总局部署微短剧专项治理 切实解决低俗化等问题",
+  "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741034.shtml"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+  "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "中国规范地震预警信息第三方播发服务 公益播发不得收费和广告营销",
+  "link": "https://www.chinanews.com.cn/gn/2026/12-01/10741002.shtml"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "‘Tech for good’: China launches nationwide AI education campaign in schools",
+  "link": "https://www.scmp.com/news/china/science/article/3376430/tech-good-china-launches-nationwide-ai-education-campaign-schools"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "China tackles offshore gambling in widening capital flight crackdown",
+  "link": "https://www.scmp.com/plus/economy/china-economy/article/3376428/china-tackles-offshore-gambling-widening-capital-flight-crackdown"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "美国数据中心建设支出首破1000亿美元，AI投资撑起建筑业增长",
+  "link": "https://wallstreetcn.com/articles/3787119"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "英伟达CFO：增长路线未受管理层风波影响，下财年营收指引不变，企业AI支出未见顶",
+  "link": "https://wallstreetcn.com/articles/3787115"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "蔚来Q3营收增长56%，净亏损收窄99%，三品牌协同推动盈利能力改善｜财报见闻",
+  "link": "https://wallstreetcn.com/articles/3787113"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "美国10月JOLTS职位空缺超预期升至2024年以来最高水平，裁员人数下降",
+  "link": "https://wallstreetcn.com/articles/3787111"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "美国11月ISM制造业指数超预期，新订单与就业走强，成本压力降温",
+  "link": "https://wallstreetcn.com/articles/3787112"
  }
 ]
