@@ -1,180 +1,5 @@
 [
  {
-  "date": "2026-11-24",
-  "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-  "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
- },
- {
-  "date": "2026-11-24",
-  "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-  "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
- },
- {
-  "date": "2026-11-24",
-  "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-  "link": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/"
- },
- {
-  "date": "2026-11-24",
-  "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit"
- },
- {
-  "date": "2026-11-24",
-  "title": "Uber, Nuro, and Lucid kick off fully driverless robotaxi testing",
-  "link": "https://www.theverge.com/transportation/1040676/uber-nuro-lucid-driverless-robotaxi-testing-bay-area"
- },
- {
-  "date": "2026-11-24",
-  "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-  "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
- },
- {
-  "date": "2026-11-24",
-  "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-  "link": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-24",
-  "title": "谷歌 Chrome 浏览器关闭后仍占用内存，元凶竟是 Gemini 相关功能",
-  "link": "https://www.ithome.com/1/031/863.htm"
- },
- {
-  "date": "2026-11-24",
-  "title": "Ladybird, the first new browser engine in years, is now available to test",
-  "link": "https://www.theverge.com/tech/1040872/ladybird-indie-browser-engine-alpha-testing"
- },
- {
-  "date": "2026-11-24",
-  "title": "Shanghai Communist Party chief Chen Jining placed under investigation",
-  "link": "https://www.scmp.com/news/china/politics/article/3375640/shanghai-party-chief-faces-corruption-probe"
- },
- {
-  "date": "2026-11-24",
-  "title": "广东部署七个方面重点任务 推动知识产权强省建设",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-24/10737193.shtml"
- },
- {
-  "date": "2026-11-24",
-  "title": "US B94 nuclear bomb designation signals renewed push for bunker-busting weapons",
-  "link": "https://www.scmp.com/news/china/military/article/3375597/us-b94-nuclear-bomb-designation-signals-renewed-push-bunker-busting-weapons"
- },
- {
-  "date": "2026-11-24",
-  "title": "China corruption watchdog investigates senior science ministry official Liu Min",
-  "link": "https://www.scmp.com/news/china/politics/article/3375564/china-corruption-watchdog-investigates-senior-science-ministry-official-liu-min"
- },
- {
-  "date": "2026-11-24",
-  "title": "Drugmaker Insmed shares rally 14% after Sanofi agrees to buy it in pharma’s biggest deal in three years",
-  "link": "https://www.cnbc.com/2026/11/24/insmed-sanofi-deal-stock-pharma.html"
- },
- {
-  "date": "2026-11-24",
-  "title": "AI风险推高美债吸引力！Pimco称一旦危机爆发，收益率将迎来“难以预测”的下行",
-  "link": "https://wallstreetcn.com/articles/3786607"
- },
- {
-  "date": "2026-11-24",
-  "title": "Nvidia value climbs by almost $1tn and tech stocks rally after Jensen Huang returns",
-  "link": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-11-24",
-  "title": "\"R2也会亏\"，银行理财市场面临“本金”考验",
-  "link": "https://wallstreetcn.com/articles/3786606"
- },
- {
-  "date": "2026-11-24",
-  "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
-  "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html"
- },
- {
-  "date": "2026-11-25",
-  "title": "Even the best AI agents struggle with everyday life",
-  "link": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/"
- },
- {
-  "date": "2026-11-25",
-  "title": "The New York Times warns photographers not to update Photoshop over AI features",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
- },
- {
-  "date": "2026-11-25",
-  "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-  "link": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/"
- },
- {
-  "date": "2026-11-25",
-  "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-  "link": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/"
- },
- {
-  "date": "2026-11-25",
-  "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-  "link": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
- },
- {
-  "date": "2026-11-25",
-  "title": "Microsoft declares ‘Code Red’ after huge Outlook outage",
-  "link": "https://www.theverge.com/news/1042025/microsoft-code-red-outlook-outage"
- },
- {
-  "date": "2026-11-25",
-  "title": "US financial crimes bureau discloses ‘cybersecurity incident’",
-  "link": "https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident"
- },
- {
-  "date": "2026-11-25",
-  "title": "Huawei found guilty of stealing trade secrets",
-  "link": "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial"
- },
- {
-  "date": "2026-11-25",
-  "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-  "link": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/"
- },
- {
-  "date": "2026-11-25",
-  "title": "微软将 OneDrive 与 SharePoint 的备份和恢复时长提升至 10 年",
-  "link": "https://www.ithome.com/1/032/460.htm"
- },
- {
-  "date": "2026-11-25",
-  "title": "China promises to help Thailand and Myanmar fight Mekong basin pollution",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3375773/china-promises-help-thailand-and-myanmar-fight-mekong-basin-pollution"
- },
- {
-  "date": "2026-11-25",
-  "title": "US-China trade war stuck in limbo as Trump nears new tariffs",
-  "link": "https://www.scmp.com/plus/economy/china-economy/article/3375755/us-china-trade-war-stuck-limbo-trump-nears-new-tariffs"
- },
- {
-  "date": "2026-11-25",
-  "title": "EU’s quantum sovereignty push shuts out China but welcomes US firms",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3375733/eus-quantum-sovereignty-push-shuts-out-china-welcomes-us-firms"
- },
- {
-  "date": "2026-11-25",
-  "title": "河北立法促进工业产品质量提升",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-25/10737670.shtml"
- },
- {
-  "date": "2026-11-25",
-  "title": "华尔街最乐观之一！德银：盈利增长叠加经济复苏，标普500明年底有望冲上9000点",
-  "link": "https://wallstreetcn.com/articles/3786688"
- },
- {
-  "date": "2026-11-25",
-  "title": "次贷危机的味道？甲骨文CDS利差已超越2008年的贝尔斯登，AI数据中心股权被抹去近半",
-  "link": "https://wallstreetcn.com/articles/3786678"
- },
- {
-  "date": "2026-11-25",
-  "title": "今晚，美联储12月决议前最后一份重磅通胀报告出炉！",
-  "link": "https://wallstreetcn.com/articles/3786680"
- },
- {
   "date": "2026-11-26",
   "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
   "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
@@ -753,5 +578,105 @@
   "date": "2026-12-01",
   "title": "美国11月ISM制造业指数超预期，新订单与就业走强，成本压力降温",
   "link": "https://wallstreetcn.com/articles/3787112"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+  "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+  "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+  "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+  "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "AWS is making Anthropic Claude available on-premises for the first time",
+  "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+  "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "英特尔旗舰 4990X BFC 处理器曝光：52 核、288MB 大缓存",
+  "link": "https://www.ithome.com/1/036/102.htm"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "消息称因内存带宽问题，特斯拉取消 AI4.5 车载 AI 芯片",
+  "link": "https://www.ithome.com/1/036/099.htm"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Twitch’s CEO is stepping down",
+  "link": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "鸿海被黑客敲诈 1500 万美元，回应称已控制被攻破的服务器并修复漏洞",
+  "link": "https://www.ithome.com/1/036/092.htm"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+  "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
+  "link": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "我国拟制定标准规范人形机器人伦理设计要求",
+  "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "中国驻美大使：中美元首“深圳之约”为两国关系提供新的战略指引",
+  "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741702.shtml"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+  "link": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "亚马逊发130亿可转债，科技巨头股权融资规模逼近4860亿美元",
+  "link": "https://wallstreetcn.com/articles/3787233"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+  "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "高盛：“去全球化陷阱”锁死供给，铜、油短缺时间恐超传统周期",
+  "link": "https://wallstreetcn.com/articles/3787235"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "美国原油库存连续四周增加，战略石油储备却降至1982年以来最低水平",
+  "link": "https://wallstreetcn.com/articles/3787228"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V",
+  "link": "https://wallstreetcn.com/articles/3787163"
  }
 ]
