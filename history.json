@@ -1,100 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-  "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
- },
- {
-  "date": "2026-11-26",
-  "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-  "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
- },
- {
-  "date": "2026-11-26",
-  "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-  "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/"
- },
- {
-  "date": "2026-11-26",
-  "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-  "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/"
- },
- {
-  "date": "2026-11-26",
-  "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-  "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
- },
- {
-  "date": "2026-11-26",
-  "title": "X is finally getting its first parental controls",
-  "link": "https://www.theverge.com/news/1043078/x-parental-controls-features"
- },
- {
-  "date": "2026-11-26",
-  "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-  "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats"
- },
- {
-  "date": "2026-11-26",
-  "title": "Amazon loses its latest attempt to get out of handling more recall notices",
-  "link": "https://www.theverge.com/tech/1042870/amazon-recall-order-cpsc"
- },
- {
-  "date": "2026-11-26",
-  "title": "Ladybird browser's first downloadable alpha is surprisingly capable",
-  "link": "https://arstechnica.com/gadgets/2026/11/ladybirds-new-alpha-shows-theres-life-beyond-chromium/"
- },
- {
-  "date": "2026-11-26",
-  "title": "1Password breach leaked customer names and emails, but not passwords",
-  "link": "https://www.theverge.com/tech/1042409/1password-data-breach-leak"
- },
- {
-  "date": "2026-11-26",
-  "title": "China and Netherlands send ‘positive signal’ over global controls on military AI",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3375936/china-and-netherlands-send-positive-signal-over-global-controls-military-ai"
- },
- {
-  "date": "2026-11-26",
-  "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
-  "link": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr"
- },
- {
-  "date": "2026-11-26",
-  "title": "成都新规获批：不得向未成年人提供虚拟亲密关系服务",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-26/10738314.shtml"
- },
- {
-  "date": "2026-11-26",
-  "title": "US trading partners’ patience wears thin as Trump slaps on new tariffs",
-  "link": "https://www.scmp.com/news/us/economy-trade-business/article/3375819/us-trading-partners-patience-wears-thin-trump-slaps-new-tariffs"
- },
- {
-  "date": "2026-11-26",
-  "title": "US federal court blocks new Trump birthright citizenship executive order",
-  "link": "https://www.scmp.com/news/us/politics/article/3375818/us-federal-court-blocks-new-trump-birthright-citizenship-executive-order"
- },
- {
-  "date": "2026-11-26",
-  "title": "美联储为何变得如此鹰派？野村：或希望避免重蹈2022年落后曲线的覆辙",
-  "link": "https://wallstreetcn.com/articles/3786777"
- },
- {
-  "date": "2026-11-26",
-  "title": "英国央行下调银行资本要求30个基点，同时警告：过度放松将危及金融稳定",
-  "link": "https://wallstreetcn.com/articles/3786776"
- },
- {
-  "date": "2026-11-26",
-  "title": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
-  "link": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html"
- },
- {
-  "date": "2026-11-26",
-  "title": "存储芯片短缺冲击美国年末购物季：苹果、微软集体涨价，消费者为AI热潮买单",
-  "link": "https://wallstreetcn.com/articles/3786766"
- },
- {
   "date": "2026-11-27",
   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
   "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
@@ -678,5 +583,100 @@
   "date": "2026-12-03",
   "title": "黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V",
   "link": "https://wallstreetcn.com/articles/3787163"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+  "link": "https://www.qbitai.com/2026/12/514888.html"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+  "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+  "link": "https://www.qbitai.com/2026/12/514860.html"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+  "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "The NSA's six steps to prepare for post-quantum cryptography",
+  "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "华硕推出 UGen Intel Arc Pro B65 Super 32GB 显卡，设计与同系列 B70 类似",
+  "link": "https://www.ithome.com/1/036/851.htm"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+  "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+  "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "China vows to engage both US parties in Congress as chip curbs loom",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3376787/china-vows-engage-both-us-parties-congress-chip-curbs-loom"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+  "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "国务院安委会印发《国家消防工作“十五五”规划》",
+  "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742536.shtml"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Pentagon’s tougher China mineral rules risk disrupting US weapons supply",
+  "link": "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "最高人民法院发布第二批涉物业纠纷典型案例",
+  "link": "https://www.chinanews.com.cn/gn/2026/12-04/10742497.shtml"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "A股三大股指冲高回落集体转跌，白酒大涨，科技权重走低，恒科指早盘涨2%后回落飘绿，MiniMax暴涨30%",
+  "link": "https://wallstreetcn.com/articles/3787338"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+  "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
+  "link": "https://wallstreetcn.com/articles/3787342"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "首度公开听证！黄仁勋“再战”国会，会后特朗普“态度松动”，Warren提出“拆分英伟达”",
+  "link": "https://wallstreetcn.com/articles/3787316"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+  "link": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html"
  }
 ]
