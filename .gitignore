@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+config.json
+**/config.json
+stock-reports/daily-review/

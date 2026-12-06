@@ -1,0 +1,74 @@
+name: Daily US Stock Report
+
+on:
+  schedule:
+    # 北京时间周二至周六 09:00 (UTC 01:00，对应美东周一至周五收盘后)
+    - cron: '0 1 * * 2-6'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "同一交易日已推送过也再推一次"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stock-report-state
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run
+        env:
+          TZ: Asia/Shanghai
+          PYTHONUNBUFFERED: "1"
+          PYTHONIOENCODING: utf-8
+          SERVER_CHAN_KEY: ${{ secrets.SERVER_CHAN_KEY }}
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          QQ_EMAIL: ${{ secrets.QQ_EMAIL }}
+          QQ_SMTP_AUTH: ${{ secrets.QQ_SMTP_AUTH }}
+          STOCK_DELIVERY_METHOD: ${{ vars.STOCK_DELIVERY_METHOD }}
+          FORCE_PUSH: ${{ inputs.force }}
+        run: |
+          EXTRA_ARGS=""
+          if [ "${FORCE_PUSH}" = "true" ]; then
+            EXTRA_ARGS="--force"
+          fi
+          python stock-reports/daily_finance_analysis.py --mode us --deliver ${EXTRA_ARGS}
+
+      - name: Upload HTML/MD report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stock-us-report-${{ github.run_number }}
+          path: stock-reports/daily-review/
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Save stock state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          if [ -f stock-reports/state.json ]; then
+            git add stock-reports/state.json
+            if ! git diff --cached --quiet; then
+              git commit -m "chore: 更新美股推送记录"
+              git pull --rebase origin main
+              git push
+            fi
+          fi
