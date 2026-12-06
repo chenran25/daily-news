@@ -14,15 +14,20 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: stock-report-state
+  group: pages
   cancel-in-progress: false
 
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout
@@ -33,7 +38,52 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run
+      - name: Generate & prepare report
+        id: gen
+        env:
+          TZ: Asia/Shanghai
+          PYTHONUNBUFFERED: "1"
+          PYTHONIOENCODING: utf-8
+          REPORT_PUBLIC_DIR: docs/reports
+          REPORT_URL_BASE: https://chenran25.github.io/daily-news/reports
+          FORCE_PUSH: ${{ inputs.force }}
+        run: |
+          EXTRA_ARGS=""
+          if [ "${FORCE_PUSH}" = "true" ]; then
+            EXTRA_ARGS="--force"
+          fi
+          python stock-reports/daily_finance_analysis.py --mode us --prepare-only ${EXTRA_ARGS}
+          if [ -f stock-reports/.pending_us.json ]; then
+            echo "has_pending=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_pending=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit & push Pages HTML
+        if: steps.gen.outputs.has_pending == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 发布美股图表报告"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Upload Pages artifact
+        if: steps.gen.outputs.has_pending == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: steps.gen.outputs.has_pending == 'true'
+        uses: actions/deploy-pages@v4
+
+      - name: Deliver notification
+        if: steps.gen.outputs.has_pending == 'true'
         env:
           TZ: Asia/Shanghai
           PYTHONUNBUFFERED: "1"
@@ -43,15 +93,9 @@ jobs:
           QQ_EMAIL: ${{ secrets.QQ_EMAIL }}
           QQ_SMTP_AUTH: ${{ secrets.QQ_SMTP_AUTH }}
           STOCK_DELIVERY_METHOD: ${{ vars.STOCK_DELIVERY_METHOD }}
-          FORCE_PUSH: ${{ inputs.force }}
-        run: |
-          EXTRA_ARGS=""
-          if [ "${FORCE_PUSH}" = "true" ]; then
-            EXTRA_ARGS="--force"
-          fi
-          python stock-reports/daily_finance_analysis.py --mode us --deliver ${EXTRA_ARGS}
+        run: python stock-reports/daily_finance_analysis.py --deliver-pending stock-reports/.pending_us.json
 
-      - name: Upload HTML/MD report
+      - name: Upload HTML/MD artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -61,11 +105,12 @@ jobs:
           retention-days: 30
 
       - name: Save stock state
+        if: steps.gen.outputs.has_pending == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          if [ -f stock-reports/state.json ]; then
-            git add stock-reports/state.json
+          if [ -f stock-reports/state_us.json ]; then
+            git add stock-reports/state_us.json
             if ! git diff --cached --quiet; then
               git commit -m "chore: 更新美股推送记录"
               git pull --rebase origin main

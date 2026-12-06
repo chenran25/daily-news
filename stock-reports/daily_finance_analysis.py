@@ -188,7 +188,8 @@ def pct_color(v): return RED if v>0 else (GREEN if v<0 else GRAY)
 def html_shell(title, head_sub, headline, sections_html):
     return f'''<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
-<script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+<script src="https://registry.npmmirror.com/echarts/5.4.3/files/dist/echarts.min.js"></script>
+<script>window.echarts||document.write('<script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"><\\/script>');</script>
 <style>
 *{{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}}
 body{{background:#f4f6fa;color:#1a3a4a;padding:24px}}
@@ -211,6 +212,7 @@ th{{color:#666;font-weight:600;background:#fafbfc}}
 .explain{{font-size:12px;color:#5b6b75;background:#f3f8fb;border-radius:8px;padding:8px 12px;margin-top:10px;line-height:1.8}}
 .risk{{background:#fff4f4;border:1px solid #f3c2c2;color:#a33;border-radius:12px;padding:14px 18px;font-size:13px;margin-top:8px}}
 ul{{line-height:1.9;font-size:14px;padding-left:18px}}
+@media(max-width:680px){{body{{padding:12px}}.kpis{{grid-template-columns:repeat(2,1fr)}}.row2{{grid-template-columns:1fr}}}}
 </style></head><body><div class="wrap">
 <header><h1>{title}</h1><div class="sub">{head_sub}</div><div class="headline">📌 {headline}</div></header>
 {sections_html}
@@ -556,6 +558,77 @@ def load_state():
 def save_state(state):
     with open(STATE_PATH,"w",encoding="utf-8") as f: json.dump(state,f,ensure_ascii=False,indent=2)
 
+def state_path_for(mode):
+    return os.path.join(os.path.dirname(os.path.abspath(__file__)),f"state_{mode}.json")
+
+def load_last_date(mode):
+    p=state_path_for(mode)
+    if os.path.exists(p):
+        try:
+            d=json.load(open(p,encoding="utf-8"))
+            return d.get("last_date") or d.get(mode) or ""
+        except Exception:
+            return ""
+    return load_state().get(mode,"")
+
+def save_last_date(mode, td):
+    with open(state_path_for(mode),"w",encoding="utf-8") as f:
+        json.dump({"mode":mode,"last_date":td},f,ensure_ascii=False,indent=2)
+
+def _render_pages_index(pub_dir):
+    docs_dir=os.path.dirname(os.path.abspath(pub_dir))
+    rel_dir=os.path.relpath(os.path.abspath(pub_dir),docs_dir).replace("\\","/").strip("/")
+    prefix=(rel_dir+"/") if rel_dir and rel_dir!="." else ""
+    files=os.listdir(pub_dir) if os.path.isdir(pub_dir) else []
+    a_files=sorted([fn for fn in files if re.match(r"^a-\d{4}-\d{2}-\d{2}\.html$",fn)],reverse=True)
+    u_files=sorted([fn for fn in files if re.match(r"^us-\d{4}-\d{2}-\d{2}\.html$",fn)],reverse=True)
+    def item_list(items, label):
+        if not items:
+            return '<li class="empty">暂无报告</li>'
+        return "".join(f'<li><a href="{prefix}{fn}">{label} {fn.split("-",1)[1][:-5]}</a></li>' for fn in items)
+    latest_a=f'<a class="btn" href="{prefix}latest-a.html">最新 A股报告</a>' if "latest-a.html" in files else ""
+    latest_u=f'<a class="btn" href="{prefix}latest-us.html">最新 美股报告</a>' if "latest-us.html" in files else ""
+    idx_html=f'''<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>每日金融分析</title>
+<style>
+*{{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}}
+body{{background:#f4f6fa;color:#1a3a4a;padding:18px}}
+.wrap{{max-width:860px;margin:0 auto}}
+header{{background:linear-gradient(135deg,#1a3a4a,#2d6a4f);color:#fff;border-radius:14px;padding:20px;margin-bottom:16px}}
+header h1{{font-size:20px;margin-bottom:8px}}
+.btns{{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}}
+.btn{{background:rgba(255,255,255,.18);color:#fff;text-decoration:none;padding:8px 14px;border-radius:8px;font-size:14px;font-weight:600}}
+.grid{{display:grid;grid-template-columns:1fr 1fr;gap:14px}}
+section{{background:#fff;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,.04)}}
+h2{{font-size:16px;margin-bottom:10px;border-left:4px solid #7EC8E3;padding-left:8px}}
+ul{{list-style:none}} li{{border-bottom:1px solid #eef1f5;padding:8px 0}} li:last-child{{border-bottom:none}}
+a{{color:#1a3a4a;text-decoration:none}} a:hover{{text-decoration:underline}} .empty{{color:#888;font-size:13px}}
+@media(max-width:640px){{.grid{{grid-template-columns:1fr}}}}
+</style></head><body><div class="wrap">
+<header><h1>📊 每日金融分析</h1><div>A股 / 美股每日复盘带图完整版</div><div class="btns">{latest_a}{latest_u}</div></header>
+<div class="grid">
+<section><h2>🇨🇳 A股历史报告</h2><ul>{item_list(a_files,"A股")}</ul></section>
+<section><h2>🇺🇸 美股历史报告</h2><ul>{item_list(u_files,"美股")}</ul></section>
+</div></div></body></html>'''
+    with open(os.path.join(docs_dir,"index.html"),"w",encoding="utf-8") as f:
+        f.write(idx_html)
+
+def publish_public_html(pub_dir, mode, td, html_path):
+    """复制报告到公开目录（带日期 + latest），保留最近 30 期并刷新 index.html。"""
+    os.makedirs(pub_dir,exist_ok=True)
+    name=f"{mode}-{td}.html"
+    shutil.copyfile(html_path,os.path.join(pub_dir,name))
+    shutil.copyfile(html_path,os.path.join(pub_dir,f"latest-{mode}.html"))
+    pat=re.compile(rf"^{re.escape(mode)}-\d{{4}}-\d{{2}}-\d{{2}}\.html$")
+    dated=sorted([fn for fn in os.listdir(pub_dir) if pat.match(fn)],reverse=True)
+    for old in dated[30:]:
+        try:
+            os.remove(os.path.join(pub_dir,old))
+        except OSError:
+            pass
+    _render_pages_index(pub_dir)
+    return name
+
 def push(title, md, html_path=None):
     """按 delivery_method 选主通道（serverchan / pushplus / email），失败自动改走 QQ 邮箱。"""
     primary=load_cfg().get("delivery_method","pushplus")
@@ -570,23 +643,34 @@ def push(title, md, html_path=None):
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument("--mode",default="both",choices=["a","us","both"]); ap.add_argument("--deliver",action="store_true")
     ap.add_argument("--force",action="store_true",help="同一交易日已推送过也再推一次")
+    ap.add_argument("--prepare-only",action="store_true",help="生成报告并发布公开HTML，暂存待推送文件但不立即发送")
+    ap.add_argument("--deliver-pending",default="",help="发送 --prepare-only 生成的待推送 JSON 文件")
     args=ap.parse_args()
-    out_dir=os.path.join(os.path.dirname(os.path.abspath(__file__)),"daily-review"); os.makedirs(out_dir,exist_ok=True)
+    if args.deliver_pending:
+        p=json.load(open(args.deliver_pending,encoding="utf-8"))
+        ok=push(p["title"],p["md"],p.get("html_path"))
+        print("  推送结果:", "成功" if ok else "未送达")
+        if ok:
+            save_last_date(p["mode"],p["td"])
+        try:
+            os.remove(args.deliver_pending)
+        except OSError:
+            pass
+        sys.exit(0 if ok else 1)
+
+    script_dir=os.path.dirname(os.path.abspath(__file__))
+    out_dir=os.path.join(script_dir,"daily-review"); os.makedirs(out_dir,exist_ok=True)
     modes=[args.mode] if args.mode!="both" else ["a","us"]
     failed=False
     for m in modes:
         kind="A股" if m=="a" else "美股"
+        pending_path=os.path.join(script_dir,f".pending_{m}.json")
         try:
             print(f"===== 生成 {kind} 报告 =====")
             if m=="a":
                 td,html,md=build_a_report()
             else:
                 td,html,md=build_us_report()
-            state=load_state()
-            if args.deliver and not args.force and state.get(m)==td:
-                # 休市日（周末/节假日）拿到的还是上一交易日数据，已推过就不再重复
-                print(f"  {td} 已推送过（休市日），跳过。")
-                continue
             path=os.path.join(out_dir,f"每日金融分析_{kind}_{td.replace('-','')}.html")
             with open(path,"w",encoding="utf-8") as f: f.write(html)
             print("  已生成:",path)
@@ -594,17 +678,33 @@ def main():
             md_path=os.path.join(out_dir,f"每日金融分析_{kind}_{td.replace('-','')}.md")
             with open(md_path,"w",encoding="utf-8") as f: f.write(md)
             print("  已生成摘要:",md_path)
-            if args.deliver:
+            if (args.deliver or args.prepare_only) and not args.force and load_last_date(m)==td:
+                # 休市日（周末/节假日）拿到的还是上一交易日数据，已推过就不再重复
+                print(f"  {td} 已推送过（休市日），跳过。")
+                if args.prepare_only and os.path.exists(pending_path):
+                    os.remove(pending_path)
+                continue
+            if args.prepare_only:
+                cfg=load_cfg(); push_md=md; public_url=""
+                if cfg.get("report_public_dir") and cfg.get("report_url_base"):
+                    name=publish_public_html(cfg["report_public_dir"],m,td,path)
+                    public_url=f"{cfg['report_url_base'].rstrip('/')}/{name}"
+                    push_md=md+f"\n[📈 点这里看带图完整版]({public_url})"
+                print(push_md)
+                with open(pending_path,"w",encoding="utf-8") as f:
+                    json.dump({"mode":m,"kind":kind,"td":td,"title":f"每日金融分析·{kind} {td}",
+                               "md":push_md,"html_path":path,"public_url":public_url},f,ensure_ascii=False,indent=2)
+            elif args.deliver:
                 cfg=load_cfg(); push_md=md
                 if cfg.get("report_public_dir") and cfg.get("report_url_base"):
                     # 复制一份英文文件名的网页版到对外目录，推送里附上链接（中文文件名放 URL 里容易坏）
-                    name=f"{m}-{td}.html"
-                    shutil.copyfile(path,os.path.join(cfg["report_public_dir"],name))
+                    name=publish_public_html(cfg["report_public_dir"],m,td,path)
                     push_md=md+f"\n[📈 点这里看带图完整版]({cfg['report_url_base'].rstrip('/')}/{name})"
+                print(push_md)
                 ok=push(f"每日金融分析·{kind} {td}",push_md,path)
                 print("  推送结果:", "成功" if ok else "未送达")
                 if ok:
-                    state[m]=td; save_state(state)
+                    save_last_date(m,td)
                 else:
                     failed=True
             else:
@@ -613,6 +713,9 @@ def main():
             failed=True
             print(f"  [错误] {kind} 生成/推送失败:", repr(e))
             import traceback; traceback.print_exc()
+            if args.prepare_only and os.path.exists(pending_path):
+                try: os.remove(pending_path)
+                except OSError: pass
             if args.deliver:
                 push(f"每日金融分析·{kind} 生成失败",f"今天的{kind}报告没有生成出来：\n{e!r}\n请查看服务器日志。")
     if failed:

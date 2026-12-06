@@ -3,3 +3,4 @@ __pycache__/
 config.json
 **/config.json
 stock-reports/daily-review/
+stock-reports/.pending_*.json
