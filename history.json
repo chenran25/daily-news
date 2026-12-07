@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-  "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
- },
- {
-  "date": "2026-11-29",
-  "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-  "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
- },
- {
-  "date": "2026-11-29",
-  "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-  "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
- },
- {
-  "date": "2026-11-29",
-  "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-  "link": "https://www.qbitai.com/2026/11/513642.html"
- },
- {
-  "date": "2026-11-29",
-  "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-  "link": "https://www.qbitai.com/2026/11/513535.html"
- },
- {
-  "date": "2026-11-29",
-  "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-  "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
- },
- {
-  "date": "2026-11-29",
-  "title": "蚂蚁百灵开源 Ming-Image-0.2-Design 模型，位列 AA 文生图总榜开放权重模型第一",
-  "link": "https://www.ithome.com/1/034/198.htm"
- },
- {
-  "date": "2026-11-29",
-  "title": "NixOS 26.11 系统发布：搭载 GNOME 51、KDE Plasma 6.8",
-  "link": "https://www.ithome.com/1/034/197.htm"
- },
- {
-  "date": "2026-11-29",
-  "title": "台积电产能吃紧，消息称三星欲凭 2nm 工艺抢夺谷歌亚马逊服务器芯片订单",
-  "link": "https://www.ithome.com/1/034/195.htm"
- },
- {
-  "date": "2026-11-29",
-  "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-  "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
- },
- {
-  "date": "2026-11-29",
-  "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739699.shtml"
- },
- {
-  "date": "2026-11-29",
-  "title": "Chinese and Japanese think tanks resume talks after row over Takaichi remarks",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3376184/chinese-and-japanese-think-tanks-resume-talks-after-row-over-takaichi-remarks"
- },
- {
-  "date": "2026-11-29",
-  "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
-  "link": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list"
- },
- {
-  "date": "2026-11-29",
-  "title": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
-  "link": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says"
- },
- {
-  "date": "2026-11-29",
-  "title": "中原首个“量超智融合计算系统”上线",
-  "link": "https://www.chinanews.com.cn/gn/2026/11-29/10739632.shtml"
- },
- {
-  "date": "2026-11-29",
-  "title": "野村下调英伟达Rubin今年出货预期19%，SpaceX撑起明年增长",
-  "link": "https://wallstreetcn.com/articles/3786932"
- },
- {
-  "date": "2026-11-29",
-  "title": "通胀压力快速消退，分析警告：美联储12月若加息，就是把顽固伪装成信誉！",
-  "link": "https://wallstreetcn.com/articles/3786931"
- },
- {
-  "date": "2026-11-29",
-  "title": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录",
-  "link": "https://wallstreetcn.com/articles/3786929"
- },
- {
-  "date": "2026-11-29",
-  "title": "高盛交易员：市场等着“沃什救市”",
-  "link": "https://wallstreetcn.com/articles/3786926"
- },
- {
-  "date": "2026-11-29",
-  "title": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
-  "link": "https://wallstreetcn.com/articles/3786925"
- },
- {
   "date": "2026-11-30",
   "title": "Jensen Huang scheduled to testify before Congress this week",
   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
@@ -688,5 +588,100 @@
   "date": "2026-12-06",
   "title": "顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
   "link": "https://wallstreetcn.com/articles/3787445"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+  "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+  "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Apple could build an App Store for AI agents",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "YouTube is demonetizing AI music",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+  "link": "https://www.qbitai.com/2026/12/515753.html"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "人类史上最大并购案告吹？特斯拉与 SpaceX 终止业务合并谈判，美股盘前跌超 10%",
+  "link": "https://www.ithome.com/1/038/259.htm"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "高通 25.74 亿新台币收购见臻，提升眼动追踪领域技术实力",
+  "link": "https://www.ithome.com/1/038/256.htm"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "美国拟放宽商业火箭发射监管，目标 2035 年实现年发射 1 万次",
+  "link": "https://www.ithome.com/1/038/251.htm"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "蓝色起源首次引入外部资本：英伟达 OpenAI 等参投，估值约 1400 亿美元",
+  "link": "https://www.ithome.com/1/038/249.htm"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "消息称三星电子 DRAM 内存报价 2026Q4 再度上涨约 20%",
+  "link": "https://www.ithome.com/1/038/247.htm"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+  "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Nvidia CEO faces hearing with House Intelligence Committee",
+  "link": "https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Senator Schumer announces plans to retire",
+  "link": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "上海市委主要负责同志职务调整 张国清兼任上海市委书记",
+  "link": "https://www.chinanews.com.cn/gn/2026/12-07/10744410.shtml"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "七千亿市值泡汤 恒大汽车难逃退市命运",
+  "link": "https://www.ftchinese.com/story/f8760319-8a07-4613-9ee7-3c9f61456b52"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "大摩Wilson：美联储一旦加息没那么鹰派，美股比4月以来任何时候都更具吸引力",
+  "link": "https://wallstreetcn.com/articles/3787513"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
+  "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "AI基建烧钱潮遇阻，新云资本开支预期大砍40%",
+  "link": "https://wallstreetcn.com/articles/3787507"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "两部门：社保基金境内投资股票等权益类资产比例合计不得超过40%",
+  "link": "https://wallstreetcn.com/articles/3787506"
  }
 ]
