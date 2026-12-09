@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-  "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
- },
- {
-  "date": "2026-12-01",
-  "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-  "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
- },
- {
-  "date": "2026-12-01",
-  "title": "Anthropic says its AI hasn’t broken current encryption standards",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
- },
- {
-  "date": "2026-12-01",
-  "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-  "link": "https://www.qbitai.com/2026/12/514193.html"
- },
- {
-  "date": "2026-12-01",
-  "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-  "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
- },
- {
-  "date": "2026-12-01",
-  "title": "Canada warns some public websites may go offline after AI cyber threats",
-  "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-12-01",
-  "title": "OpenSSL 4.1.1 发布，修复 16 个安全漏洞",
-  "link": "https://www.ithome.com/1/035/373.htm"
- },
- {
-  "date": "2026-12-01",
-  "title": "日本最大电力企业 JERA 遭黑客攻击，400 余项数据被窃取",
-  "link": "https://www.ithome.com/1/035/372.htm"
- },
- {
-  "date": "2026-12-01",
-  "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
-  "link": "https://www.ithome.com/1/035/371.htm"
- },
- {
-  "date": "2026-12-01",
-  "title": "China’s new export rules may block US access to robotics hardware",
-  "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
- },
- {
-  "date": "2026-12-01",
-  "title": "广电总局部署微短剧专项治理 切实解决低俗化等问题",
-  "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741034.shtml"
- },
- {
-  "date": "2026-12-01",
-  "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
-  "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
- },
- {
-  "date": "2026-12-01",
-  "title": "中国规范地震预警信息第三方播发服务 公益播发不得收费和广告营销",
-  "link": "https://www.chinanews.com.cn/gn/2026/12-01/10741002.shtml"
- },
- {
-  "date": "2026-12-01",
-  "title": "‘Tech for good’: China launches nationwide AI education campaign in schools",
-  "link": "https://www.scmp.com/news/china/science/article/3376430/tech-good-china-launches-nationwide-ai-education-campaign-schools"
- },
- {
-  "date": "2026-12-01",
-  "title": "China tackles offshore gambling in widening capital flight crackdown",
-  "link": "https://www.scmp.com/plus/economy/china-economy/article/3376428/china-tackles-offshore-gambling-widening-capital-flight-crackdown"
- },
- {
-  "date": "2026-12-01",
-  "title": "美国数据中心建设支出首破1000亿美元，AI投资撑起建筑业增长",
-  "link": "https://wallstreetcn.com/articles/3787119"
- },
- {
-  "date": "2026-12-01",
-  "title": "英伟达CFO：增长路线未受管理层风波影响，下财年营收指引不变，企业AI支出未见顶",
-  "link": "https://wallstreetcn.com/articles/3787115"
- },
- {
-  "date": "2026-12-01",
-  "title": "蔚来Q3营收增长56%，净亏损收窄99%，三品牌协同推动盈利能力改善｜财报见闻",
-  "link": "https://wallstreetcn.com/articles/3787113"
- },
- {
-  "date": "2026-12-01",
-  "title": "美国10月JOLTS职位空缺超预期升至2024年以来最高水平，裁员人数下降",
-  "link": "https://wallstreetcn.com/articles/3787111"
- },
- {
-  "date": "2026-12-01",
-  "title": "美国11月ISM制造业指数超预期，新订单与就业走强，成本压力降温",
-  "link": "https://wallstreetcn.com/articles/3787112"
- },
- {
   "date": "2026-12-03",
   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
@@ -683,5 +583,105 @@
   "date": "2026-12-08",
   "title": "微软呼吁对前沿AI模型实施安全监管，限制能够破解加密的私有AI",
   "link": "https://wallstreetcn.com/articles/3787613"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Google is rolling out its Gemini AI agent for work",
+  "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+  "link": "https://www.qbitai.com/2026/12/516148.html"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+  "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Canva’s new AI agent can design across its entire platform",
+  "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Rivian 发布 D2 无人驾驶出租车：基于 R2 打造，计划 2028 年加入 Uber",
+  "link": "https://www.ithome.com/1/039/546.htm"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "TikTok first company to be fined under Australia's social media ban",
+  "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Hacking suspects face online curbs in UK cyber crime action plan",
+  "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+  "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "内存价格持续上涨，英特尔预测 2027 年 PC 市场消费量下降 10%",
+  "link": "https://www.ithome.com/1/039/539.htm"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Canada unveils ‘responsible’ China pivot in first foreign policy plan in 20 years",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3377479/canada-unveils-responsible-china-pivot-first-foreign-policy-plan-20-years"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
+  "link": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "China executes former Nanjing official in rare death penalty case over US$330m bribery",
+  "link": "https://www.scmp.com/news/china/politics/article/3377468/china-executes-former-nanjing-official-rare-death-penalty-case-over-us330m-bribery"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "China expresses ‘serious concern’ over reports CIA is sharing intelligence with AI firms",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+  "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+  "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "比特币暴跌反噬特朗普媒体集团：25亿美元投资豪赌陷入困境，抵押融资接连触发追保",
+  "link": "https://wallstreetcn.com/articles/3787724"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "November home sales plunge nearly 15%, even as prices finally fall",
+  "link": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "加拿大央行连续第二次加息至2.75%，行长称利率已至中性水平",
+  "link": "https://wallstreetcn.com/articles/3787722"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "4000亿美元主权巨头淡马锡发声：计划2031年前将AI配置上限提至15%",
+  "link": "https://wallstreetcn.com/articles/3787719"
  }
 ]
