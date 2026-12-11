@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-  "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
- },
- {
-  "date": "2026-12-03",
-  "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-  "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
- },
- {
-  "date": "2026-12-03",
-  "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-  "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
- },
- {
-  "date": "2026-12-03",
-  "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-  "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
- },
- {
-  "date": "2026-12-03",
-  "title": "AWS is making Anthropic Claude available on-premises for the first time",
-  "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
- },
- {
-  "date": "2026-12-03",
-  "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-  "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
- },
- {
-  "date": "2026-12-03",
-  "title": "英特尔旗舰 4990X BFC 处理器曝光：52 核、288MB 大缓存",
-  "link": "https://www.ithome.com/1/036/102.htm"
- },
- {
-  "date": "2026-12-03",
-  "title": "消息称因内存带宽问题，特斯拉取消 AI4.5 车载 AI 芯片",
-  "link": "https://www.ithome.com/1/036/099.htm"
- },
- {
-  "date": "2026-12-03",
-  "title": "Twitch’s CEO is stepping down",
-  "link": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down"
- },
- {
-  "date": "2026-12-03",
-  "title": "鸿海被黑客敲诈 1500 万美元，回应称已控制被攻破的服务器并修复漏洞",
-  "link": "https://www.ithome.com/1/036/092.htm"
- },
- {
-  "date": "2026-12-03",
-  "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-  "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
- },
- {
-  "date": "2026-12-03",
-  "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
-  "link": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing"
- },
- {
-  "date": "2026-12-03",
-  "title": "我国拟制定标准规范人形机器人伦理设计要求",
-  "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml"
- },
- {
-  "date": "2026-12-03",
-  "title": "中国驻美大使：中美元首“深圳之约”为两国关系提供新的战略指引",
-  "link": "https://www.chinanews.com.cn/gn/2026/12-02/10741702.shtml"
- },
- {
-  "date": "2026-12-03",
-  "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
-  "link": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility"
- },
- {
-  "date": "2026-12-03",
-  "title": "亚马逊发130亿可转债，科技巨头股权融资规模逼近4860亿美元",
-  "link": "https://wallstreetcn.com/articles/3787233"
- },
- {
-  "date": "2026-12-03",
-  "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-  "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
- },
- {
-  "date": "2026-12-03",
-  "title": "高盛：“去全球化陷阱”锁死供给，铜、油短缺时间恐超传统周期",
-  "link": "https://wallstreetcn.com/articles/3787235"
- },
- {
-  "date": "2026-12-03",
-  "title": "美国原油库存连续四周增加，战略石油储备却降至1982年以来最低水平",
-  "link": "https://wallstreetcn.com/articles/3787228"
- },
- {
-  "date": "2026-12-03",
-  "title": "黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V",
-  "link": "https://wallstreetcn.com/articles/3787163"
- },
- {
   "date": "2026-12-04",
   "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
   "link": "https://www.qbitai.com/2026/12/514888.html"
@@ -778,5 +678,105 @@
   "date": "2026-12-10",
   "title": "AI融资风险有多大？欧洲央行拟全面摸查银行隐性敞口",
   "link": "https://wallstreetcn.com/articles/3787819"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+  "link": "https://www.qbitai.com/2026/12/516661.html"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+  "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "刚刚，OpenAI被曝解散了数学团队",
+  "link": "https://www.qbitai.com/2026/12/516523.html"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Google engineer resigns over ‘reckless pace of AI development’",
+  "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+  "link": "https://www.qbitai.com/2026/12/516515.html"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "This is Microsoft’s new Windows 11 wallpaper",
+  "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三",
+  "link": "https://www.ithome.com/1/040/783.htm"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+  "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "高途教育：部分业务系统数据遭未授权获取，可能包括用户手机号等",
+  "link": "https://www.ithome.com/1/040/767.htm"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "我国牵头，全球首个法定数字货币 ISO 国际标准发布",
+  "link": "https://www.ithome.com/1/040/763.htm"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "A federal THC ban is a buzzkill for customers and businesses",
+  "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Senate inches closer on vote to avoid an end-of-day government shutdown",
+  "link": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Chinese leader Xi Jinping to set out stance on economic growth at Miami G20 summit",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3377716/china-confirms-xi-jinping-will-travel-miami-g20-summit-latest-donald-trump-meeting"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "China urges Europe to negotiate over trade as France warns of ‘unsustainable’ deficit",
+  "link": "https://www.scmp.com/news/china/diplomacy/article/3377694/china-urges-europe-negotiate-over-trade-france-warns-unsustainable-deficit"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "多部门推动工业和信息化领域非常规水利用",
+  "link": "https://www.chinanews.com.cn/gn/2026/12-11/10747200.shtml"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "“芯片美元”撑起强势美元，也埋下新软肋：一旦AI股票回调，资金流向或逆转",
+  "link": "https://wallstreetcn.com/articles/3787926"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "戴尔大跌8%！英伟达调整AI硬件供应模式，Nscale数据中心停建影响订单",
+  "link": "https://wallstreetcn.com/articles/3787928"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "晶华微涉嫌欺诈发行，国泰海通拟联合两家中介机构先行赔付",
+  "link": "https://wallstreetcn.com/articles/3787927"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+  "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "美股流动性亮起红灯！英伟达跌破黄仁勋复职前低点，抛售不再局限于AI板块",
+  "link": "https://wallstreetcn.com/articles/3787924"
  }
 ]
