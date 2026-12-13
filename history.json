@@ -1,100 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-  "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
- },
- {
-  "date": "2026-12-05",
-  "title": "DoorDash systems were hacked using ‘automated AI tools’",
-  "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
- },
- {
-  "date": "2026-12-05",
-  "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-  "link": "https://www.qbitai.com/2026/12/515539.html"
- },
- {
-  "date": "2026-12-05",
-  "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-  "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
- },
- {
-  "date": "2026-12-05",
-  "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-  "link": "https://www.qbitai.com/2026/12/515458.html"
- },
- {
-  "date": "2026-12-05",
-  "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-  "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
- },
- {
-  "date": "2026-12-05",
-  "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-  "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
- },
- {
-  "date": "2026-12-05",
-  "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-  "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
- },
- {
-  "date": "2026-12-05",
-  "title": "信息通信行业首个反诈自律公约发布：24 家企业共同签署，推动涉诈信息共享与联动",
-  "link": "https://www.ithome.com/1/037/523.htm"
- },
- {
-  "date": "2026-12-05",
-  "title": "Chrome will stop trusting popular HTTPS certificates in March",
-  "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
- },
- {
-  "date": "2026-12-05",
-  "title": "何立峰同法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话",
-  "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743420.shtml"
- },
- {
-  "date": "2026-12-05",
-  "title": "中国海警局新闻发言人就菲蓄意干扰我海洋调查作业发表谈话",
-  "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743415.shtml"
- },
- {
-  "date": "2026-12-05",
-  "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-  "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
- },
- {
-  "date": "2026-12-05",
-  "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
-  "link": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion"
- },
- {
-  "date": "2026-12-05",
-  "title": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
-  "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743391.shtml"
- },
- {
-  "date": "2026-12-05",
-  "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-  "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories"
- },
- {
-  "date": "2026-12-05",
-  "title": "风向变了！全球养老金巨头正在加速撤离美国资产",
-  "link": "https://wallstreetcn.com/articles/3787433"
- },
- {
-  "date": "2026-12-05",
-  "title": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市",
-  "link": "https://wallstreetcn.com/articles/3787432"
- },
- {
-  "date": "2026-12-05",
-  "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-  "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories"
- },
- {
   "date": "2026-12-06",
   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
@@ -783,5 +688,95 @@
   "date": "2026-12-12",
   "title": "英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累",
   "link": "https://wallstreetcn.com/articles/3787943"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+  "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Google may have paused its work with data labeling startup Mercor",
+  "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+  "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "乐元素 UE5 侦探开放世界《白银之城》今日公测，登陆 PC、PS5 与移动平台",
+  "link": "https://www.ithome.com/1/041/263.htm"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等",
+  "link": "https://www.ithome.com/1/041/262.htm"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "古尔曼：苹果将在 iOS 28 系统重塑 iPhone 多任务体验",
+  "link": "https://www.ithome.com/1/041/261.htm"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "古尔曼：苹果计划 2027 年全面重新设计 Apple Watch 三大产品线，watchOS 迎来重新审视",
+  "link": "https://www.ithome.com/1/041/259.htm"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "货不对板：高中生花 3286 元买“i9 级处理器”电脑、使用卡顿严重，法院判决商家全额退款并赔偿",
+  "link": "https://www.ithome.com/1/041/254.htm"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "China must divert water from the Tibetan Plateau to the northwest: lead scientist",
+  "link": "https://www.scmp.com/news/china/science/article/3377502/china-must-divert-water-tibetan-plateau-northwest-lead-scientist"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+  "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Taiwan quadruples US advisory budget to embed Pentagon expertise year-round",
+  "link": "https://www.scmp.com/news/china/military/article/3377892/taiwan-quadruples-us-advisory-budget-embed-pentagon-expertise-year-round"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "‘Globalism is over’, Vance says as vice-president sets tone for US hosting G20",
+  "link": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+  "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象",
+  "link": "https://wallstreetcn.com/articles/3787973"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "下周，欧英日一起加息？",
+  "link": "https://wallstreetcn.com/articles/3787974"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势",
+  "link": "https://wallstreetcn.com/articles/3787972"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "资深央行记者：压不住通胀，美联储可能扼杀美国经济",
+  "link": "https://wallstreetcn.com/articles/3787971"
  }
 ]
