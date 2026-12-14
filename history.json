@@ -1,105 +1,5 @@
 [
  {
-  "date": "2026-12-06",
-  "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-  "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
- },
- {
-  "date": "2026-12-06",
-  "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-  "link": "https://www.qbitai.com/2026/12/515599.html"
- },
- {
-  "date": "2026-12-06",
-  "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-  "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
- },
- {
-  "date": "2026-12-06",
-  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
- },
- {
-  "date": "2026-12-06",
-  "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-  "link": "https://www.qbitai.com/2026/12/515552.html"
- },
- {
-  "date": "2026-12-06",
-  "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-  "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/"
- },
- {
-  "date": "2026-12-06",
-  "title": "国家数据集团：有不法分子假冒国家数据集团名义开发 App、网页等，已向有关部门举报",
-  "link": "https://www.ithome.com/1/037/752.htm"
- },
- {
-  "date": "2026-12-06",
-  "title": "摩尔线程交付 2 万卡全功能 GPU 刷新单体纪录，集群点亮用于大模型训练",
-  "link": "https://www.ithome.com/1/037/721.htm"
- },
- {
-  "date": "2026-12-06",
-  "title": "马斯克：Colossus 2 数据中心 IT 电力容量将在约 30 天内翻倍",
-  "link": "https://www.ithome.com/1/037/720.htm"
- },
- {
-  "date": "2026-12-06",
-  "title": "消息称 SK 海力士明年不再生产 24GB LPDDR5X 移动端内存，手机厂商将 12~16GB 作为主流配置",
-  "link": "https://www.ithome.com/1/037/716.htm"
- },
- {
-  "date": "2026-12-06",
-  "title": "China’s ‘brazen’ satellite weapon test poses a challenge: US Pacific commander Paparo",
-  "link": "https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo"
- },
- {
-  "date": "2026-12-06",
-  "title": "中国驻菲使馆就美驻菲使馆涉南海错误言论表明立场",
-  "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743804.shtml"
- },
- {
-  "date": "2026-12-06",
-  "title": "China backs Africa’s call for greater influence on UN Security Council",
-  "link": "https://www.scmp.com/news/china/diplomacy/article/3377006/china-backs-africas-call-greater-influence-un-security-council"
- },
- {
-  "date": "2026-12-06",
-  "title": "我国为重复使用火箭设立标准体系",
-  "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743747.shtml"
- },
- {
-  "date": "2026-12-06",
-  "title": "中国海警依法驱离日非法进入中国钓鱼岛领海船只",
-  "link": "https://www.chinanews.com.cn/gn/2026/12-06/10743728.shtml"
- },
- {
-  "date": "2026-12-06",
-  "title": "下周重磅日程：美联储加不加？加多少？",
-  "link": "https://wallstreetcn.com/articles/3787359"
- },
- {
-  "date": "2026-12-06",
-  "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
-  "link": "https://wallstreetcn.com/articles/3787451"
- },
- {
-  "date": "2026-12-06",
-  "title": "紧急“求助”贝森特，日本急了，市场紧盯“日元太上皇”",
-  "link": "https://wallstreetcn.com/articles/3787449"
- },
- {
-  "date": "2026-12-06",
-  "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-  "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
- },
- {
-  "date": "2026-12-06",
-  "title": "顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
-  "link": "https://wallstreetcn.com/articles/3787445"
- },
- {
   "date": "2026-12-07",
   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
   "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
@@ -778,5 +678,100 @@
   "date": "2026-12-13",
   "title": "资深央行记者：压不住通胀，美联储可能扼杀美国经济",
   "link": "https://wallstreetcn.com/articles/3787971"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Google’s new Gemini agent takes on Muse and Instinct",
+  "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+  "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+  "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Claude users’ biggest request is AI safety",
+  "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+  "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "程序员问答平台 Stack Overflow CEO 否认自家平台正在消亡，称已为 AI 打造专属编程社区",
+  "link": "https://www.ithome.com/1/041/811.htm"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+  "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "美亚数据：英特尔“Arrow Lake”处理器 11 月销量环比大涨 578.9%",
+  "link": "https://www.ithome.com/1/041/810.htm"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "欧盟放行法国未成年人社交媒体禁令，15 岁以下用户将受限",
+  "link": "https://www.ithome.com/1/041/802.htm"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "美团：已处置 3500 多家给同行刷差评的商家，大众点评对异常评价前置主动拦截率达 92%",
+  "link": "https://www.ithome.com/1/041/799.htm"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+  "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
+  "link": "https://www.chinanews.com.cn/gn/2026/12-15/10748686.shtml"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Xi warns G20 leaders against ‘protectionism’ ahead of bilateral meeting with Donald Trump",
+  "link": "https://www.scmp.com/news/us/diplomacy/article/3377918/g20-miami-summit-opens-xi-jinping-and-donald-trump-prepare-meet-again"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "DNC picks Philadelphia for 2028 convention",
+  "link": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "美股上涨，闪迪涨超8%，Anthropic面临大规模解禁跌3%，美债走强，油价上涨，黄金下跌",
+  "link": "https://wallstreetcn.com/articles/3788013"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "铝市遭遇1980年代以来最强逼空！LME第三次出手干预",
+  "link": "https://wallstreetcn.com/articles/3788057"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+  "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+  "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "美国圣路易斯联储主席Musalem：要将通胀率降至2%，我们需要“几次”加息",
+  "link": "https://wallstreetcn.com/articles/3788061"
  }
 ]
